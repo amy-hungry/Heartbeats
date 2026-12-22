@@ -1,4 +1,5 @@
 import {calculateResult} from './scoring.js';
+import {buildResultURL, isLocalURL, socialShareURL} from './share.js';
 const app=document.querySelector('#app'), modal=document.querySelector('#modal'), modalBody=document.querySelector('#modal-body');
 const SAVE='heartbeats.quiz.save.v2', RESULT='heartbeats.result.v1', SETTINGS='heartbeats.settings.v2';
 const A='../assets/';
@@ -116,7 +117,7 @@ function boundaries(){
 }
 function renderResult(){
   const r=result(),t=types.typeByCode[r.self.code];
-  app.innerHTML='<section class="result">'+topbar('你的預言書',false)+'<main class="result-main"><header class="result-header"><div class="eyebrow">Your Heartbeats</div><h1>你遇見了自己</h1><p>'+esc(story.endings[state.ending].title)+' · 每一種選擇，都可能是了解自己的開始。</p></header><div class="result-grid">'+profileHTML(r.self,state.selfGender)+profileHTML(r.ideal,state.gender,true)+'</div><p class="fineprint">四維比例來自各 5 題的選擇頻率，不代表準確率。理想伴侶結果反映你的偏好，並不預測誰真正適合你。</p>'+boundaries()+'<section class="section"><h2>分享這次心動</h2><div class="share-preview"><img src="'+animal(t.code)+'" alt=""><div><b>我是 '+esc(t.name)+'</b><p class="muted">邀請朋友也翻開自己的預言書。</p></div></div><label><input type="checkbox" id="share-ideal"> 同時分享理想伴侶類型</label><div class="share-grid">'+btn('下載限動圖卡（9:16）','imageStory','primary')+btn('下載貼文圖卡（4:5）','imagePost')+btn('分享至社群','share')+btn('複製連結','copy')+'</div><p class="share-status" id="share-status" role="status"></p><p class="fineprint">圖卡與連結只分享人格類型，預設不含理想伴侶、作答、性別偏好或私人界線。正式分享網址須先部署公開網站。</p></section><section class="section"><h3>想再寫一次故事嗎？</h3><p>重新開始會清除本機這次的測驗紀錄。</p>'+btn('重新開始','restart','primary')+'</section><p class="fineprint">'+esc(types.notice)+'</p></main></section>';
+  app.innerHTML='<section class="result">'+topbar('你的預言書',false)+'<main class="result-main"><header class="result-header"><div class="eyebrow">Your Heartbeats</div><h1>你遇見了自己</h1><p>'+esc(story.endings[state.ending].title)+' · 每一種選擇，都可能是了解自己的開始。</p></header><div class="result-grid">'+profileHTML(r.self,state.selfGender)+profileHTML(r.ideal,state.gender,true)+'</div><p class="fineprint">四維比例來自各 5 題的選擇頻率，不代表準確率。理想伴侶結果反映你的偏好，並不預測誰真正適合你。</p>'+boundaries()+'<section class="section"><h2>分享這次心動</h2><div class="share-preview"><img src="'+animal(t.code)+'" alt=""><div><b>我是 '+esc(t.name)+'</b><p class="muted">邀請朋友也翻開自己的預言書。</p></div></div><label><input type="checkbox" id="share-ideal"> 同時分享理想伴侶類型</label><div class="share-grid">'+btn('下載限動圖卡（9:16）','imageStory','primary')+btn('下載貼文圖卡（4:5）','imagePost')+btn('分享到 LINE','shareLine')+btn('分享到 Threads','shareThreads')+btn('其他社群','share')+btn('複製連結','copy')+'</div><p class="share-status" id="share-status" role="status"></p><p class="fineprint">圖卡與連結只分享人格類型，預設不含理想伴侶、作答、性別偏好或私人界線。LINE 與 Threads 可開啟平台的分享畫面；Instagram 請下載圖卡後上傳並貼上連結。正式分享網址須先部署公開網站。</p></section><section class="section"><h3>想再寫一次故事嗎？</h3><p>重新開始會清除本機這次的測驗紀錄。</p>'+btn('重新開始','restart','primary')+'</section><p class="fineprint">'+esc(types.notice)+'</p></main></section>';
   document.querySelector('#private-note').addEventListener('input',e=>{state.note=e.target.value;save()});
 }
 function openModal(html){modalBody.innerHTML=html;if(!modal.open)modal.showModal()}
@@ -128,9 +129,15 @@ function settingsDialog(){
 const pins=[['library',25,22],['classroom',74,22],['cafe',25,48],['path',55,51],['dorm',23,77],['track',78,77]];
 function mapDialog(){let n=story.nodes[state.index],bg=state.phase==='outcome'?chosen(n)[0]?.background||n.background:n.background;openModal('<h2>校園地圖</h2><p class="muted">目前場景：'+esc(story.locations[bg])+'</p><div class="map-wrap"><img src="'+A+'backgrounds/map.webp" alt="像素校園地圖">'+pins.map(([k,x,y])=>'<button class="map-dot '+(bg===k?'current':state.visited.includes(k)?'visited':'')+'" data-action="place" data-id="'+k+'" style="left:'+x+'%;top:'+y+'%">'+esc(story.locations[k])+'</button>').join('')+'</div><p id="map-location" class="map-log">已走過：'+state.visited.map(k=>story.locations[k]).filter(Boolean).join('、')+'</p><div class="close-row">'+btn('回到故事','close','primary')+'</div>')}
 function status(s){let e=document.querySelector('#share-status');if(e)e.textContent=s}
-function shared(){let r=result(),dual=!!document.querySelector('#share-ideal')?.checked;let url=new URL('../result/'+r.self.code+'/',location.href);if(dual)url.searchParams.set('ideal',r.ideal.code);return {r,dual,url:url.href,text:'我是 '+types.typeByCode[r.self.code].name+'（'+r.self.code+'）'+(dual?'，我的心動對象是 '+types.typeByCode[r.ideal.code].name+'（'+r.ideal.code+'）':'')+'！你呢？一起翻開《心動預言書》。'}}
+function shared(){let r=result(),dual=!!document.querySelector('#share-ideal')?.checked;let url=buildResultURL(location.href,r.self.code,dual?r.ideal.code:null);return {r,dual,url,text:'我是 '+types.typeByCode[r.self.code].name+'（'+r.self.code+'）'+(dual?'，我的心動對象是 '+types.typeByCode[r.ideal.code].name+'（'+r.ideal.code+'）':'')+'！你呢？一起翻開《心動預言書》。'}}
 async function copyLink(){let {url}=shared();try{await navigator.clipboard.writeText(url);status('連結已複製。'+(isLocal()?' 目前是本機網址，部署後才能分享給其他人。':''))}catch{openModal('<h2>複製分享連結</h2><textarea class="note" readonly rows="3">'+esc(url)+'</textarea><p>請選取並複製。'+(isLocal()?'此為本機測試網址。':'')+'</p><div class="close-row">'+btn('完成','close')+'</div>');modal.querySelector('textarea').select()}}
-function isLocal(){return location.protocol==='file:'||['localhost','127.0.0.1','::1','[::1]'].includes(location.hostname)||/^192\.168\.|^10\./.test(location.hostname)}
+function isLocal(){return isLocalURL(location.href)}
+function shareDirect(platform){
+  const {text,url}=shared();
+  if(isLocal()){status('目前是本機測試網址，部署後即可分享到 '+(platform==='line'?'LINE':'Threads')+'。');return}
+  const link=socialShareURL(platform,url,text);
+  openModal('<h2>分享到 '+(platform==='line'?'LINE':'Threads')+'</h2><p>即將開啟分享頁面，貼文或訊息須由你確認送出。</p><p class="muted">'+esc(text)+'</p><p><a class="note" href="'+esc(link)+'" target="_blank" rel="noopener noreferrer">開啟 '+(platform==='line'?'LINE 分享選單':'Threads 發文畫面')+' ↗</a></p><div class="close-row">'+btn('取消','close')+'</div>');
+}
 async function nativeShare(){const {text,url}=shared();if(isLocal()){status('目前是本機測試網址，請先部署到公開網站；你仍可下載圖片或複製連結測試。');return}try{if(navigator.share){await navigator.share({title:'Heartbeats｜心動預言書',text,url});status('已開啟分享流程。')}else await copyLink()}catch(e){if(e.name!=='AbortError')status('無法開啟分享選單，可使用複製連結或下載圖卡。')}}
 function img(src){return new Promise((resolve,reject)=>{let i=new Image();i.onload=()=>resolve(i);i.onerror=reject;i.src=src})}
 function wrapText(ctx,text,x,y,max,line,limit=99){let row='',n=0;for(const c of text){if(ctx.measureText(row+c).width>max&&row){ctx.fillText(row,x,y);y+=line;n++;row='';if(n>=limit)return y;}row+=c;}if(row)ctx.fillText(row,x,y);return y+line}
@@ -171,6 +178,8 @@ document.addEventListener('click',e=>{
     case 'selfMale':case 'selfFemale':state.selfGender=action==='selfMale'?'male':'female';save();renderResult();app.querySelector('[data-action="'+(action==='selfMale'?'selfFemale':'selfMale')+'"]').focus({preventScroll:true});break;
     case 'copy':copyLink();break;
     case 'share':nativeShare();break;
+    case 'shareLine':shareDirect('line');break;
+    case 'shareThreads':shareDirect('threads');break;
     case 'imageStory':downloadCard(1920);break;
     case 'imagePost':downloadCard(1350);break;
   }
