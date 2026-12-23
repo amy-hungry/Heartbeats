@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {normalizeProfile,encodeProfile,decodeProfile} from '../shared/result.js';
+import {compareCouple,matchSingles} from '../src/memberB/matching.js';
+import {chatMessages} from '../backend/chat-core.js';
+import {onRequestPost,onRequestGet} from '../functions/api/chat.js';
+const one={code:'FTCR',counts:{F:4,G:1,T:4,I:1,C:4,B:1,R:4,P:1}},two={code:'GIBP',counts:{F:1,G:4,T:1,I:4,C:1,B:4,R:1,P:4}};
+assert.deepEqual(decodeProfile(encodeProfile(one)),one);
+assert.throws(()=>normalizeProfile({...one,code:'GIBP'}));assert.throws(()=>normalizeProfile({...one,counts:{...one.counts,F:8}}));
+assert.equal(compareCouple({self:one},{self:two}).avgAlignment,40);
+assert.equal(matchSingles({self:one,userId:'me'},[{userId:'a',self:one},{userId:'b',self:two}],'low')[0].userId,'b');
+assert.equal(matchSingles({self:one,userId:'me'},[{userId:'a',self:one},{userId:'b',self:two}],'high')[0].userId,'a');
+assert.throws(()=>chatMessages({code:'FTCR',stage:'dating',message:'x',history:[{role:'system',content:'x'}]}));
+const body={code:'FTCR',stage:'dating',message:'你好',history:[]};assert.equal(chatMessages(body).at(-1).content,'你好');
+const req=(code)=>new Request('https://example.test/api/chat',{method:'POST',headers:{origin:'https://example.test','content-type':'application/json','x-heartbeats-code':code},body:JSON.stringify(body)});
+const env={AI:{run:async()=>({response:'你好，很高興認識你。'})},HB_DEMO_CODE:'test'};
+assert.equal((await onRequestGet({env:{}})).status,200);assert.equal((await onRequestPost({request:req('wrong'),env})).status,403);assert.equal((await onRequestPost({request:req('test'),env:{}})).status,503);assert.equal((await (await onRequestPost({request:req('test'),env})).json()).reply,'你好，很高興認識你。');
+console.log('PASS integrations: validation, pair comparison, high/low ranking, AI input validation and mocked cloud handler');

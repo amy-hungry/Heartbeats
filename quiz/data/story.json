@@ -1,0 +1,1802 @@
+{
+  "chapters": [
+    "序章｜故事尚未寫下的那一頁",
+    "第一章｜恰好遇見你",
+    "第二章｜比朋友多一點",
+    "第三章｜兩個人的日常",
+    "第四章｜愛並不總是晴天",
+    "第五章｜未來的我們"
+  ],
+  "nodes": [
+    {
+      "id": "P00",
+      "chapter": 0,
+      "title": "一本沒有書名的筆記本",
+      "scene": "星期五，17:42，圖書館",
+      "background": "library",
+      "location": "圖書館",
+      "mode": "story",
+      "text": [
+        "你闔上讀了一整個下午的書，伸了個懶腰。圖書館裡傳來學生收拾書包的聲音。又是平凡的一天。",
+        "起身時，你注意到書架上的一本筆記本。封面沒有書名，裡面也不像一般的館藏書。",
+        "你抽出它，翻開封面。",
+        "如果有一天，你遇見了一個讓你微微心動的人，\n你希望，那會是怎麼樣的一個人？"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "一位讓我心動的男性。",
+          "result": "後面的頁面全是空白。你忍不住笑了一下。正準備放回去，身後傳來「不好意思，可以借過一下嗎？」你往旁邊退，筆記本卻滑落。對方彎下腰撿起它。\n\n「你的書。」\n\n逆光讓你看不清對方的模樣。你道了謝。對方輕輕點頭，轉身離開。低頭時，你發現空白頁上多了一行字：\n\n第一頁：恰好遇見你。",
+          "background": "library",
+          "emotion": "neutral",
+          "field": "genderPreference",
+          "value": "male"
+        },
+        {
+          "id": "B",
+          "text": "一位讓我心動的女性。",
+          "result": "後面的頁面全是空白。你忍不住笑了一下。正準備放回去，身後傳來「不好意思，可以借過一下嗎？」你往旁邊退，筆記本卻滑落。對方彎下腰撿起它。\n\n「你的書。」\n\n逆光讓你看不清對方的模樣。你道了謝。對方輕輕點頭，轉身離開。低頭時，你發現空白頁上多了一行字：\n\n第一頁：恰好遇見你。",
+          "background": "library",
+          "emotion": "neutral",
+          "field": "genderPreference",
+          "value": "female"
+        },
+        {
+          "id": "C",
+          "text": "沒有特別的偏好，就交給緣分吧。",
+          "result": "後面的頁面全是空白。你忍不住笑了一下。正準備放回去，身後傳來「不好意思，可以借過一下嗎？」你往旁邊退，筆記本卻滑落。對方彎下腰撿起它。\n\n「你的書。」\n\n逆光讓你看不清對方的模樣。你道了謝。對方輕輕點頭，轉身離開。低頭時，你發現空白頁上多了一行字：\n\n第一頁：恰好遇見你。",
+          "background": "library",
+          "emotion": "neutral",
+          "field": "genderPreference",
+          "value": "any"
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "chapter": 1,
+      "title": "原來我們修同一堂課",
+      "scene": "星期一 10:08，教室靠窗",
+      "background": "classroom",
+      "location": "教室",
+      "mode": "story",
+      "text": [
+        "你踩著上課鐘聲走進教室，正想找座位，聽見：「這邊沒有人喔。」",
+        "是上星期五在圖書館遇到的那個人。",
+        "老師公布下週要兩人一組，你們很自然地組了隊。下課後，你其實有點想在作業之外多認識對方。今天兩人都不趕時間。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「欸，下次下課要不要一起去買喝的？我覺得跟你聊天應該滿有趣的。」",
+          "result": "對方：「好啊，先交換聯絡方式吧。」兩人一起走出教室。",
+          "background": "corridor",
+          "emotion": "happy",
+          "profile": "self",
+          "pole": "F"
+        },
+        {
+          "id": "B",
+          "text": "先交換作業用的聯絡方式。相處幾堂課之後，如果真的聊得來，再找機會單獨見面。",
+          "result": "對方：「那下次上課見！」你們各自離開。",
+          "background": "corridor",
+          "emotion": "neutral",
+          "profile": "self",
+          "pole": "G"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "chapter": 1,
+      "title": "突然空下來的下午",
+      "scene": "星期三 15:16，教學大樓外，手機訊息浮現",
+      "background": "corridor",
+      "location": "教學大樓",
+      "mode": "chat",
+      "text": [
+        "下午臨時停課。你原本想用空下來的時間散步、聽音樂，手機卻亮起：「你下午是不是也停課了？我剛要買喝的，你要不要一起？」",
+        "你也確實有空，兩種安排都會讓你覺得愉快。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「好啊，我們等等找個地方坐一坐？」",
+          "result": "你們走進校園咖啡館，從課程聊到興趣。",
+          "background": "cafe",
+          "emotion": "neutral",
+          "profile": "self",
+          "pole": "T"
+        },
+        {
+          "id": "B",
+          "text": "「我今天想自己走走，下次再一起！」",
+          "result": "「好喔，享受你的下午哈哈。」你戴上耳機，沿著樹蔭回宿舍。",
+          "background": "path",
+          "emotion": "comfort",
+          "profile": "self",
+          "pole": "I"
+        }
+      ]
+    },
+    {
+      "id": "I01",
+      "chapter": 1,
+      "title": "有人記得你隨口說過的話",
+      "scene": "星期四 12:24，校園餐廳",
+      "background": "canteen",
+      "location": "校園餐廳",
+      "mode": "story",
+      "text": [
+        "這陣子你們偶爾傳訊息。排隊時，對方從袋裡拿出多買的一杯飲料：「剛才買一送一。你之前不是說你喜歡這個嗎？」",
+        "你才想起，自己某次聊天時確實提過。接過飲料後，對方有點不好意思：「除了作業，我其實也想多認識你。想約你有空再出去；如果你喜歡先自然熟一點，也可以。」",
+        "你已經知道自己願意認識對方，現在想的是對方靠近你的方式。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「你想約就直接約，我滿喜歡你這麼坦率的。」",
+          "result": "對方笑了一聲：「那我下次想到好地方就跟你說。」",
+          "background": "canteen",
+          "emotion": "happy",
+          "profile": "ideal",
+          "pole": "F"
+        },
+        {
+          "id": "B",
+          "text": "「不用急著找機會，我比較喜歡先在平常相處裡慢慢熟起來。」",
+          "result": "「好啊，那就照自然的節奏。」",
+          "background": "canteen",
+          "emotion": "neutral",
+          "profile": "ideal",
+          "pole": "G"
+        }
+      ]
+    },
+    {
+      "id": "I06",
+      "chapter": 1,
+      "title": "沒有理由的訊息",
+      "scene": "星期日 23:38，宿舍與聊天介面",
+      "background": "dorm",
+      "location": "宿舍",
+      "mode": "chat",
+      "text": [
+        "「欸欸，我剛看到一個超好笑的影片。」",
+        "「不知道為什麼突然想到你哈哈哈。」",
+        "你忍不住笑了。不是作業，也沒有什麼特別的理由。聊了幾句，對方說：「如果看到有趣的東西，我可以常常傳給你啊。」"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「傳啊！我滿喜歡收到你分享的生活小事。」",
+          "result": "對方又分享一個迷因，你們聊了幾分鐘。",
+          "background": "dorm",
+          "emotion": "happy",
+          "profile": "ideal",
+          "pole": "T"
+        },
+        {
+          "id": "B",
+          "text": "「偶爾突然收到這種東西就很有趣了，不用每天特別找話題啦。」",
+          "result": "對方回覆笑臉，各自準備休息。",
+          "background": "dorm",
+          "emotion": "neutral",
+          "profile": "ideal",
+          "pole": "I"
+        }
+      ],
+      "chapterEnd": "筆記本浮現「有些人不是突然闖進你的生活，而是在某一天，你發現自己開始期待與對方見面。」"
+    },
+    {
+      "id": "I02",
+      "chapter": 2,
+      "title": "這算是約會嗎？",
+      "scene": "星期四 16:36，圖書館",
+      "background": "library",
+      "location": "圖書館",
+      "mode": "story",
+      "text": [
+        "「解脫了！」對方把筆電闔上，接著找出市集的活動資訊。「這週末有個市集，好像是你會喜歡的風格。要不要一起？」",
+        "「還有誰會去嗎？」",
+        "「沒有啊，就我們兩個。」對方有些不好意思，「我其實想跟你更進一步認識；如果你比較喜歡先當一般朋友出去，也完全可以。」"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「你願意早一點講清楚你對我的想法，我覺得滿好的。」",
+          "result": "對方露出有點害羞的笑容：「那週末見。」",
+          "background": "library",
+          "emotion": "shy",
+          "profile": "ideal",
+          "pole": "F"
+        },
+        {
+          "id": "B",
+          "text": "「我們不用急著定義這次出遊，先自然相處就好了。」",
+          "result": "「好，那就去好好玩。」",
+          "background": "library",
+          "emotion": "comfort",
+          "profile": "ideal",
+          "pole": "G"
+        }
+      ]
+    },
+    {
+      "id": "S16",
+      "chapter": 2,
+      "title": "一張值得留下的照片",
+      "scene": "星期六 17:12，夕陽市集",
+      "background": "market",
+      "location": "夕陽市集",
+      "mode": "story",
+      "text": [
+        "你們吃了點心，逛到市集尾端。對方問你可不可以拍張照。你同意後，對方舉起手機：「這個光線好好看。」",
+        "附近有拍貼機，也有一家剛好有座位的餐廳；剩下的時間只足夠安排其中一個活動，而兩者預算與時間都可接受，並不影響回程。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「去拍貼吧！難得一起出來，想留個紀念。」",
+          "result": "你們倒數時亂比手勢，最後各拿一張照片。",
+          "background": "photobooth",
+          "emotion": "happy",
+          "profile": "self",
+          "pole": "R"
+        },
+        {
+          "id": "B",
+          "text": "「先舒服地坐下來吃點東西，順便整理今天剩下的行程吧。剛拍的照片就很棒了。」",
+          "result": "聊著喜歡的攤位，兩人慢慢吃完飯。",
+          "background": "restaurant",
+          "emotion": "neutral",
+          "profile": "self",
+          "pole": "P"
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "chapter": 2,
+      "title": "原來對方也會這樣跟別人相處",
+      "scene": "星期一 12:45，餐廳",
+      "background": "canteen",
+      "location": "校園餐廳",
+      "mode": "story",
+      "text": [
+        "你知道你們還沒有確認關係，對方當然可以自由和朋友相處。但那個瞬間，你發現自己有點在意。對方也看見了你，揮手打招呼。",
+        "午餐後你們剛好有能平靜交談的空間。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "今天獨處時就輕聲問：「我剛剛發現自己有一點在意。我們可以聊一下嗎？」",
+          "result": "對方認真聽你說，兩人談了彼此目前的關係。",
+          "background": "corridor",
+          "emotion": "confused",
+          "profile": "self",
+          "pole": "C"
+        },
+        {
+          "id": "B",
+          "text": "先完整整理自己在意的是什麼，告訴對方晚點想談，再找安靜的時間聊。",
+          "result": "晚上你們約好下課後交談，也釐清了彼此的感受。",
+          "background": "path",
+          "emotion": "comfort",
+          "profile": "self",
+          "pole": "B"
+        }
+      ]
+    },
+    {
+      "id": "I07",
+      "chapter": 2,
+      "title": "原來我們各自都有生活",
+      "scene": "星期五 21:26，宿舍手機",
+      "background": "dorm",
+      "location": "宿舍",
+      "mode": "chat",
+      "text": [
+        "「我明天跟高中朋友出去～好久沒見了，應該會聊很久哈哈。」",
+        "對方說：「我可以有空傳幾張照片給你，或者好好跟朋友聚一聚，回來再聊。你明天有安排嗎？」"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「看到什麼有趣的就跟我分享啊，我喜歡也能參與你的一點日常。」",
+          "result": "隔天下午，你收到一張聚會餐點照片。",
+          "background": "dorm",
+          "emotion": "happy",
+          "profile": "ideal",
+          "pole": "T"
+        },
+        {
+          "id": "B",
+          "text": "「好好跟朋友玩就好！有空之後再交換故事。」",
+          "result": "隔天你也照自己的安排度過，晚些時候兩人聊了幾句。",
+          "background": "path",
+          "emotion": "neutral",
+          "profile": "ideal",
+          "pole": "I"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "chapter": 2,
+      "title": "我們現在是什麼關係？",
+      "scene": "星期三 18:03，操場，天色轉紫",
+      "background": "track",
+      "location": "操場",
+      "mode": "story",
+      "text": [
+        "對方停下腳步：「我最近滿期待跟你見面的。你是不是也有一樣的想法？」",
+        "你確實有好感。你們都願意討論這段關係，沒有人需要當場作出承諾。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「其實我也是。我想試著和你交往，再慢慢了解彼此。」",
+          "result": "對方笑著回應：「好啊。」",
+          "background": "track",
+          "emotion": "happy",
+          "profile": "self",
+          "pole": "F",
+          "field": "relationship",
+          "value": "dating"
+        },
+        {
+          "id": "B",
+          "text": "「我對你有好感，但想再多認識你一點，好好想過再決定。」",
+          "result": "「好，我們慢慢來。」",
+          "background": "track",
+          "emotion": "neutral",
+          "profile": "self",
+          "pole": "G",
+          "field": "relationship",
+          "value": "slow"
+        }
+      ],
+      "chapterEnd": "筆記本上的人影第一次出現微微揚起的嘴角。「心動或許只需要一個瞬間，但走進彼此的生活，可以有不同的速度。」"
+    },
+    {
+      "id": "S07",
+      "chapter": 3,
+      "title": "原來我們真的在一起了",
+      "scene": "星期一 08:53，教室桌上的早餐",
+      "background": "classroom",
+      "location": "教室",
+      "mode": "story",
+      "text": [
+        "「早安。」對方把早餐放在你桌上，頓了一下，「我的另一半。」",
+        "你們都笑了。下課後，發現每週三下午恰好都沒課。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「不然每個星期三下午留給我們兩個？」",
+          "result": "對方在行事曆暫留這個時段，遇到別的安排再商量。",
+          "background": "classroom",
+          "emotion": "happy",
+          "profile": "self",
+          "pole": "T"
+        },
+        {
+          "id": "B",
+          "text": "「好巧！有想一起做的事情，就看那週的安排約。」",
+          "result": "對方點頭：「好啊，這樣各自也有彈性。」",
+          "background": "classroom",
+          "emotion": "neutral",
+          "profile": "self",
+          "pole": "I"
+        }
+      ],
+      "conditionalIntro": {
+        "field": "relationship",
+        "value": "slow",
+        "text": "幾個星期過去了。你們依然一起上課、聊天，比上次更了解彼此。後來，在雙方再次確認心意後，你們決定開始交往。"
+      }
+    },
+    {
+      "id": "I16",
+      "chapter": 3,
+      "title": "你想收到什麼？",
+      "scene": "生日將近，晚上，校園咖啡館",
+      "background": "cafe",
+      "location": "咖啡館",
+      "mode": "story",
+      "text": [
+        "「你生日快到了欸。我想了兩個禮物，一個是可以留下我們回憶的小東西，另一個是你最近一直說需要的東西。我預算都有留好。」",
+        "對方沒有要求你猜，也沒把選擇當成愛的考試。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「我比較想收到能讓我想起我們的東西。」",
+          "result": "生日當天，你拆開對方親手整理的照片小卡。",
+          "background": "cafe",
+          "emotion": "happy",
+          "profile": "ideal",
+          "pole": "R"
+        },
+        {
+          "id": "B",
+          "text": "「我比較希望是那個生活上真的用得到的東西。」",
+          "result": "對方送來你之前提過的物品，也寫了一張短卡片。",
+          "background": "cafe",
+          "emotion": "happy",
+          "profile": "ideal",
+          "pole": "P"
+        }
+      ]
+    },
+    {
+      "id": "I11",
+      "chapter": 3,
+      "title": "習慣不一樣也沒關係",
+      "scene": "星期二傍晚，圖書館外",
+      "background": "library",
+      "location": "圖書館",
+      "mode": "story",
+      "text": [
+        "你們原本約好一起讀書，對方發現你比較喜歡安靜而自己有時會找你說話。「欸，我剛剛好像有打斷你。有些話我想弄清楚，我怕我猜錯你的意思。」",
+        "你們都不急著趕下一件事，也能平靜談。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「你現在想到就直接跟我說吧，我比較喜歡不用一直猜。」",
+          "result": "對方立即問你讀書時需要怎樣的互動，兩人說清楚。",
+          "background": "library",
+          "emotion": "confused",
+          "profile": "ideal",
+          "pole": "C"
+        },
+        {
+          "id": "B",
+          "text": "「你可以先想清楚，等我們讀完再坐下來聊，我會比較自在。」",
+          "result": "對方記下想討論的事情，在約定時間開口。",
+          "background": "library",
+          "emotion": "neutral",
+          "profile": "ideal",
+          "pole": "B"
+        }
+      ]
+    },
+    {
+      "id": "S17",
+      "chapter": 3,
+      "title": "第一個紀念日",
+      "scene": "星期六 14:15，商店街",
+      "background": "street",
+      "location": "商店街",
+      "mode": "story",
+      "text": [
+        "再過幾天就是交往滿一個月。你看到一本可以收藏照片與票根的手工相冊，也記得對方最近有一件日用品需要換新。兩份禮物價格相近，你這次打算準備其中一份。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "買相冊，把共同回憶整理進去。",
+          "result": "對方翻著照片說：「原來你都還留著！」",
+          "background": "street",
+          "emotion": "happy",
+          "profile": "self",
+          "pole": "R"
+        },
+        {
+          "id": "B",
+          "text": "買對方需要的物品，讓這份心意能真正融入日常。",
+          "result": "「你真的有記得我說過這個喔！」",
+          "background": "street",
+          "emotion": "happy",
+          "profile": "self",
+          "pole": "P"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "chapter": 3,
+      "title": "走進彼此的生活",
+      "scene": "星期五 17:30，校園步道",
+      "background": "path",
+      "location": "校園步道",
+      "mode": "story",
+      "text": [
+        "對方提起下個月幾位好友的聚餐。「我滿想讓他們知道，最近生活裡多了一個很重要的人。」你們都對見面有好感，也知道不必為了證明感情而勉強參加。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「好啊，我也想趁現在認識對你很重要的人。」",
+          "result": "對方開始介紹朋友們，你們約好日期。",
+          "background": "path",
+          "emotion": "happy",
+          "profile": "self",
+          "pole": "F"
+        },
+        {
+          "id": "B",
+          "text": "「我希望我們先多享受兩人相處的時間，熟悉一點再介紹也不遲。」",
+          "result": "對方不急著安排行程。",
+          "background": "path",
+          "emotion": "comfort",
+          "profile": "self",
+          "pole": "G"
+        }
+      ]
+    },
+    {
+      "id": "B01",
+      "chapter": 3,
+      "title": "要讓大家知道嗎？",
+      "scene": "咖啡館、手機相簿",
+      "background": "cafe",
+      "location": "咖啡館",
+      "mode": "story",
+      "text": [
+        "你們剛拍完一張合照。對方打開限時動態編輯畫面：「這張可以發嗎？」"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「可以啊，標記我，我也想轉發。」",
+          "result": "共識為可公開及標記。",
+          "background": "cafe",
+          "emotion": "neutral",
+          "field": "socialDisclosure",
+          "value": "public_tag"
+        },
+        {
+          "id": "B",
+          "text": "「可以發，但先不要標記我。」",
+          "result": "共識為可以分享合照，不標記。",
+          "background": "cafe",
+          "emotion": "neutral",
+          "field": "socialDisclosure",
+          "value": "public_no_tag"
+        },
+        {
+          "id": "C",
+          "text": "「我想先只留給我們，之後再公開好不好？」",
+          "result": "對方關掉編輯畫面，保留私人照片。",
+          "background": "cafe",
+          "emotion": "neutral",
+          "field": "socialDisclosure",
+          "value": "private"
+        }
+      ]
+    },
+    {
+      "id": "I03",
+      "chapter": 3,
+      "title": "第一次去更遠的地方",
+      "scene": "星期六下午，校園咖啡館，車站時刻表",
+      "background": "cafe",
+      "location": "咖啡館",
+      "mode": "story",
+      "text": [
+        "你們各自看過附近城市的景點。兩個人都想有一天一起去，時間和預算都可安排。對方說：「我想帶你去那個地方，一起走出我們平常的生活圈。近期成行也行，等更熟悉一點再規劃也行。」"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「你如果現在就想開始規劃，我會很期待！」",
+          "result": "對方傳來可以討論的日期，不直接替你訂行程。",
+          "background": "cafe",
+          "emotion": "happy",
+          "profile": "ideal",
+          "pole": "F"
+        },
+        {
+          "id": "B",
+          "text": "「我比較喜歡你先保留這個想法，等我們再相處一陣子後提起。」",
+          "result": "對方收藏景點，暫時不安排日期。",
+          "background": "cafe",
+          "emotion": "neutral",
+          "profile": "ideal",
+          "pole": "G"
+        }
+      ]
+    },
+    {
+      "id": "S18",
+      "chapter": 3,
+      "title": "一個空下來的小時",
+      "scene": "星期三下午，校園小路，陽光穿過樹葉",
+      "background": "path",
+      "location": "校園步道",
+      "mode": "story",
+      "text": [
+        "你們只剩一小時可以相處。兩個人最近都有想採買的日用品；另一邊，附近也有一個很美的小展覽，你們一直想一起去。今天不處理採買也來得及，兩種安排皆合理。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「我們去看展吧！想把這個下午留下來。」",
+          "result": "對方和你在展場慢慢走。",
+          "background": "exhibition",
+          "emotion": "happy",
+          "profile": "self",
+          "pole": "R"
+        },
+        {
+          "id": "B",
+          "text": "「先一起把生活需要的東西買好，順便聊聊這幾天的事吧。」",
+          "result": "你們各自挑選生活用品，也幫彼此記住需要的東西。",
+          "background": "store",
+          "emotion": "neutral",
+          "profile": "self",
+          "pole": "P"
+        }
+      ]
+    },
+    {
+      "id": "I12",
+      "chapter": 3,
+      "title": "那句話沒有那個意思",
+      "scene": "晚上，宿舍與聊天畫面",
+      "background": "dorm",
+      "location": "宿舍",
+      "mode": "chat",
+      "text": [
+        "你在訊息裡開了個玩笑，對方突然停了幾分鐘。「我剛剛好像把你的意思理解錯了。我想釐清一下，不然腦袋一直在想。」",
+        "你沒有要責怪對方，也暫時有空。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「如果你有誤會就直接問，我寧可你早點提出來。」",
+          "result": "兩人立刻確認原意。",
+          "background": "dorm",
+          "emotion": "comfort",
+          "profile": "ideal",
+          "pole": "C"
+        },
+        {
+          "id": "B",
+          "text": "「你可以先想一下自己是哪裡不舒服，我們晚上約個時間再聊。」",
+          "result": "對方整理想法後，如約通話。",
+          "background": "dorm",
+          "emotion": "comfort",
+          "profile": "ideal",
+          "pole": "B"
+        }
+      ]
+    },
+    {
+      "id": "I08",
+      "chapter": 3,
+      "title": "今天有點沒有力氣談戀愛",
+      "scene": "星期三 18:21，考前的圖書館",
+      "background": "library",
+      "location": "圖書館",
+      "mode": "story",
+      "text": [
+        "你回訊息：「我可能還要讀很久。」",
+        "「辛苦了🥹 我可以帶晚餐過去，不聊天也沒關係；或者你想自己專心讀，我們考完再見也可以！」"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「來陪我吧！就算各做各的，我也會覺得你在身旁很安心。」",
+          "result": "對方帶著晚餐，在一旁安靜讀書。",
+          "background": "library",
+          "emotion": "comfort",
+          "profile": "ideal",
+          "pole": "T"
+        },
+        {
+          "id": "B",
+          "text": "「謝謝你！今天讓我專心把事情做好，考完再好好見面。」",
+          "result": "對方回覆加油，你獨自在書桌前完成讀書計畫。",
+          "background": "library",
+          "emotion": "comfort",
+          "profile": "ideal",
+          "pole": "I"
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "chapter": 3,
+      "title": "第一次不愉快的約會",
+      "scene": "星期六 16:42，電影院外",
+      "background": "cinema",
+      "location": "電影院",
+      "mode": "story",
+      "text": [
+        "對方記錯電影場次，你們錯過了原本的時間。下一場要再等兩個小時，而你晚間已有安排。",
+        "「可是昨天不是說好了嗎？」",
+        "兩人一時不知道接什麼。附近有安靜的地方可以談；也可以先回去，稍後約好電話。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "找地方坐下，現在把各自在意的事情說清楚，再決定剩餘行程。",
+          "result": "你們坐下談，對方為記錯場次道歉。",
+          "background": "cafe",
+          "emotion": "confused",
+          "profile": "self",
+          "pole": "C"
+        },
+        {
+          "id": "B",
+          "text": "先暫停對話，保留原有行程，約今晚再通話。",
+          "result": "晚上你們如約談話，兩人都比較能說清楚感受。",
+          "background": "dorm",
+          "emotion": "confused",
+          "profile": "self",
+          "pole": "B"
+        }
+      ]
+    },
+    {
+      "id": "I17",
+      "chapter": 3,
+      "title": "週末要怎麼重新安排？",
+      "scene": "電影事件後幾天，咖啡館",
+      "background": "cafe",
+      "location": "咖啡館",
+      "mode": "story",
+      "text": [
+        "你們已經釐清上一件事，對方問：「下次見面，我可以安排一條有景可以慢慢逛的路線，也可以先找間舒服的店、順便把最近需要處理的事一起安排好。兩個方案時間都差不多。」"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「我想要那條小路線，難得有時間可以一起創造新的回憶。」",
+          "result": "兩人散步，留下幾張照片。",
+          "background": "path",
+          "emotion": "happy",
+          "profile": "ideal",
+          "pole": "R"
+        },
+        {
+          "id": "B",
+          "text": "「我更期待你把日常的事情一起想好，這樣見面時也可以比較舒服。」",
+          "result": "對方確認行程和座位，兩人完成一些生活安排。",
+          "background": "cafe-night",
+          "emotion": "comfort",
+          "profile": "ideal",
+          "pole": "P"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "chapter": 3,
+      "title": "一則深夜訊息",
+      "scene": "星期五 23:56，便利商店外",
+      "background": "store",
+      "location": "便利商店",
+      "mode": "story",
+      "text": [
+        "對方手機亮起，通知預覽是：「睡了嗎？突然有點想找你聊天。」",
+        "對方說：「朋友傳的，等等再回。」你沒有查看手機，兩人後來聊到什麼情況會讓彼此在意。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「我比較在意內容是不是有曖昧意味。」",
+          "result": "對方點點頭，和你一起討論什麼內容會讓彼此不舒服。",
+          "background": "store",
+          "emotion": "neutral",
+          "field": "interactingBoundaries",
+          "value": "ambiguous_content"
+        },
+        {
+          "id": "B",
+          "text": "「經常深夜單獨進行情感交流，即使沒有明顯曖昧，我也想討論界線。」",
+          "result": "對方點點頭，和你一起討論什麼內容會讓彼此不舒服。",
+          "background": "store",
+          "emotion": "neutral",
+          "field": "interactingBoundaries",
+          "value": "late_private_emotion"
+        },
+        {
+          "id": "C",
+          "text": "「我更在意有沒有隱瞞或違反彼此的共識。」",
+          "result": "對方點點頭，和你一起討論什麼內容會讓彼此不舒服。",
+          "background": "store",
+          "emotion": "neutral",
+          "field": "interactingBoundaries",
+          "value": "disclosure_agreement"
+        },
+        {
+          "id": "D",
+          "text": "視情境而定，我想先了解更多。",
+          "result": "對方點點頭，和你一起討論什麼內容會讓彼此不舒服。",
+          "background": "store",
+          "emotion": "neutral",
+          "field": "interactingBoundaries",
+          "value": "uncertain"
+        }
+      ],
+      "multi": true,
+      "chapterEnd": "筆記本上的身影逐漸出現服裝與身體輪廓。「愛並不是找到一個和自己完全一樣的人，而是開始理解那些與自己不一樣的地方。」"
+    },
+    {
+      "id": "S19",
+      "chapter": 4,
+      "title": "我們好像都變忙了",
+      "scene": "星期一 22:32，宿舍",
+      "background": "dorm",
+      "location": "宿舍",
+      "mode": "chat",
+      "text": [
+        "「好久沒一起出去玩了。下週剛好交往滿三個月欸！」對方傳訊息。你們都很忙，不過有一小段空閒時間；可以留個簡單紀念，也能專心處理期末事務，之後完整約會。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「再忙也可以留一點時間給我們吧？吃頓飯、寫張小卡都好。」",
+          "result": "你們挑一小段不影響其他行程的時間，約了簡單紀念。",
+          "background": "dorm",
+          "emotion": "happy",
+          "profile": "self",
+          "pole": "R"
+        },
+        {
+          "id": "B",
+          "text": "「我們先把期末事情處理完，等真正有空再安排，這樣也比較沒壓力。」",
+          "result": "你們暫定考試之後一起出去。",
+          "background": "dorm",
+          "emotion": "comfort",
+          "profile": "self",
+          "pole": "P"
+        }
+      ]
+    },
+    {
+      "id": "I09",
+      "chapter": 4,
+      "title": "忙碌的日子也能相處",
+      "scene": "宿舍聊天介面",
+      "background": "dorm",
+      "location": "宿舍",
+      "mode": "chat",
+      "text": [
+        "「這週好多事喔。我可以在每天忙完時跟你簡短聊一點，或是我們各自把該完成的事情做好，有空再分享。」",
+        "你知道對方兩種安排都願意，並不是不希望見面。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「我會喜歡你每天稍微分享一下日常，就算只聊幾句也好。」",
+          "result": "對方開始在有空的時間發送幾則簡短訊息，不要求立即回覆。",
+          "background": "dorm",
+          "emotion": "comfort",
+          "profile": "ideal",
+          "pole": "T"
+        },
+        {
+          "id": "B",
+          "text": "「不用特別每天留時間，事情忙完後有空再聊就好。」",
+          "result": "你們各自進行自己的期末計畫，沒有固定聊天任務。",
+          "background": "dorm",
+          "emotion": "neutral",
+          "profile": "ideal",
+          "pole": "I"
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "chapter": 4,
+      "title": "等不到的電話",
+      "scene": "星期五 22:48，宿舍，時鐘",
+      "background": "dorm",
+      "location": "宿舍",
+      "mode": "chat",
+      "text": [
+        "你洗完澡，準備了幾件想聊天的趣事。約好的時間過了，卻沒有來電。",
+        "十一點多，對方終於回覆：「對不起！！有個朋友心情不好找我聊天，我忘記看時間。你還醒著嗎？」"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「我等你滿久了，有點不開心。我們現在可以聊一下嗎？」",
+          "result": "對方確認你已經有談話的餘裕，打來電話。",
+          "background": "dorm",
+          "emotion": "sad",
+          "profile": "self",
+          "pole": "C"
+        },
+        {
+          "id": "B",
+          "text": "「我還醒著，但我想先讓自己休息一下，明天再跟你說。」",
+          "result": "對方道歉，約隔天的時間，並如約赴約。",
+          "background": "path",
+          "emotion": "comfort",
+          "profile": "self",
+          "pole": "B"
+        }
+      ]
+    },
+    {
+      "id": "B03a",
+      "chapter": 4,
+      "title": "如果是對方遇到這件事",
+      "scene": "上述通話或隔日談話",
+      "background": "dorm",
+      "location": "宿舍",
+      "mode": "story",
+      "text": [
+        "對方解釋：「朋友遇到感情問題，所以我陪對方聊了一下。我沒有其他意思。」",
+        "「我想知道，如果以後在同樣的情況——我們已約好十點通話，晚上九點四十八分朋友找我，想聊非緊急的感情問題——你會希望我怎麼做？」",
+        "你們約定，無論如何，都可以把彼此在意的事情說出來。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「可以陪朋友，之後再補回原本的通話，即使事前沒通知我也能接受。」",
+          "result": "對方認真聽你說，了解了你的期待。",
+          "background": "dorm",
+          "emotion": "neutral",
+          "field": "partnerStandard",
+          "value": "notify_after_ok"
+        },
+        {
+          "id": "B",
+          "text": "「可以陪朋友，但希望先告知我、一起協調通話時間。」",
+          "result": "對方認真聽你說，了解了你的期待。",
+          "background": "dorm",
+          "emotion": "neutral",
+          "field": "partnerStandard",
+          "value": "coordinate_before"
+        },
+        {
+          "id": "C",
+          "text": "「我想先保留我們原本的約定，再另外找適合的時間陪朋友。」",
+          "result": "對方認真聽你說，了解了你的期待。",
+          "background": "dorm",
+          "emotion": "neutral",
+          "field": "partnerStandard",
+          "value": "keep_agreement"
+        }
+      ]
+    },
+    {
+      "id": "B03b",
+      "chapter": 4,
+      "title": "如果今天換成我呢？",
+      "scene": "一週後 21:48，宿舍，時鐘",
+      "background": "dorm",
+      "location": "宿舍",
+      "mode": "chat",
+      "text": [
+        "一週後，21:48。這次是你自己的朋友傳來訊息：「最近感情上有點問題，想找人聊聊。」你們原本約好十點通話，朋友的情況並不緊急。",
+        "你忽然想起上星期發生的事。這次的角色似乎對調了。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "先陪朋友，之後再向伴侶說明、補回原定通話，即使沒先通知。",
+          "result": "你先陪朋友聊天，之後向伴侶說明，再商量補上的時間。",
+          "background": "dorm",
+          "emotion": "neutral",
+          "field": "selfStandard",
+          "value": "notify_after_ok"
+        },
+        {
+          "id": "B",
+          "text": "先告知伴侶並協調十點通話，再陪朋友。",
+          "result": "對方回覆：「好，那我們改個時間。」",
+          "background": "dorm",
+          "emotion": "neutral",
+          "field": "selfStandard",
+          "value": "coordinate_before"
+        },
+        {
+          "id": "C",
+          "text": "保留十點的原約定，關心朋友並另約適合的時間聊。",
+          "result": "你關心朋友、另約時間，原定通話如期開始。",
+          "background": "dorm",
+          "emotion": "neutral",
+          "field": "selfStandard",
+          "value": "keep_agreement"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "chapter": 4,
+      "title": "手機裡的秘密",
+      "scene": "星期六下午，咖啡館",
+      "background": "cafe",
+      "location": "咖啡館",
+      "mode": "story",
+      "text": [
+        "「如果你還是在意，我可以讓你看看那天的對話。」對方把手機放在桌上。「我只是希望你不要一直誤會。」"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「不用看，我希望我們把界線和約定講清楚。」",
+          "result": "你們沒有查看手機，轉而討論彼此需要的界線。",
+          "background": "cafe",
+          "emotion": "neutral",
+          "field": "privacy",
+          "value": "private_conversations"
+        },
+        {
+          "id": "B",
+          "text": "「你可以說明當時的情況，但不用給我看其他人的完整對話。」",
+          "result": "對方說明當時的情況，沒有展示朋友的完整對話。",
+          "background": "cafe",
+          "emotion": "neutral",
+          "field": "privacy",
+          "value": "context_with_consent"
+        },
+        {
+          "id": "C",
+          "text": "「如果有必要，我希望雙方先同意，再討論哪些相關內容可以分享，也尊重朋友的隱私。」",
+          "result": "你們先確認彼此是否願意，並尊重第三方的隱私。",
+          "background": "cafe",
+          "emotion": "neutral",
+          "field": "privacy",
+          "value": "limited_voluntary_sharing"
+        }
+      ]
+    },
+    {
+      "id": "I13",
+      "chapter": 4,
+      "title": "我們好像都很小心",
+      "scene": "星期一 17:56，教學大樓走廊，下雨",
+      "background": "rain",
+      "location": "雨天走廊",
+      "mode": "story",
+      "text": [
+        "「最近我有點不知道該怎麼開口。我想把事情弄清楚，又怕讓你不舒服。」對方看著窗外，「我正在想，我可以現在說，也可以先把想法整理好，約晚上談。」"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「我希望你有想法就適時開口，我們現在找個地方聊吧。」",
+          "result": "兩人走進空教室，對方先說出自己在意的事情。",
+          "background": "classroom",
+          "emotion": "confused",
+          "profile": "ideal",
+          "pole": "C"
+        },
+        {
+          "id": "B",
+          "text": "「晚點再好好談也可以。我會欣賞你先整理過再把感受說出來。」",
+          "result": "你們約好晚上通話，對方如約提出想法。",
+          "background": "dorm",
+          "emotion": "comfort",
+          "profile": "ideal",
+          "pole": "B"
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "chapter": 4,
+      "title": "一張被改掉的行程表",
+      "scene": "放學後，走廊長椅",
+      "background": "corridor",
+      "location": "教學大樓",
+      "mode": "story",
+      "text": [
+        "你和對方原先一起規劃週末活動，對方想臨時換地點。你有自己的考量，兩個人說了幾句後都有些不高興，但沒有大吵。現在能平靜聊，也有稍後討論的時間。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「先不要改，我們現在把為什麼想換、各自在意什麼講一講。」",
+          "result": "你們各說理由，最後找到另一個方案。",
+          "background": "corridor",
+          "emotion": "confused",
+          "profile": "self",
+          "pole": "C"
+        },
+        {
+          "id": "B",
+          "text": "「已經有點卡住了，我想等我想清楚再討論。我們吃完飯後談？」",
+          "result": "兩人暫時保留原規劃，吃完飯後如約討論。",
+          "background": "corridor",
+          "emotion": "confused",
+          "profile": "self",
+          "pole": "B"
+        }
+      ]
+    },
+    {
+      "id": "I14",
+      "chapter": 4,
+      "title": "被朋友問起的那一刻",
+      "scene": "隔日，校園餐廳",
+      "background": "canteen",
+      "location": "校園餐廳",
+      "mode": "story",
+      "text": [
+        "你們照之前約好的方式回應朋友。離開後，對方有一個不同的想法想提出：「我剛才想了一下，我們對怎麼回應別人好像不完全一樣。」",
+        "你接受彼此可以有不同看法，考慮如何讓對方提出討論會比較舒服。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「現在說沒關係，我比較喜歡你早一點告訴我你的想法。」",
+          "result": "對方主動說明，兩人釐清公開關係的共識。",
+          "background": "restaurant",
+          "emotion": "confused",
+          "profile": "ideal",
+          "pole": "C"
+        },
+        {
+          "id": "B",
+          "text": "「你可以先整理想法，我希望你準備好再來和我談，我們約今晚吧。」",
+          "result": "對方在約定時間提出具體想法。",
+          "background": "dorm",
+          "emotion": "neutral",
+          "profile": "ideal",
+          "pole": "B"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "chapter": 4,
+      "title": "有喜歡的人，也有喜歡的事情",
+      "scene": "週六下午，社團活動海報、校園操場",
+      "background": "club",
+      "location": "社團",
+      "mode": "story",
+      "text": [
+        "你和對方都各自想嘗試一項活動，也對同一個共同活動有興趣。今天兩人都空出一段時間，無論怎麼安排，都不會讓任何一方放棄重要目標。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「我們一起試試那個新活動吧，我想把這件事變成我們共同的體驗。」",
+          "result": "共同參與活動，回程交換最喜歡的部分。",
+          "background": "club",
+          "emotion": "happy",
+          "profile": "self",
+          "pole": "T"
+        },
+        {
+          "id": "B",
+          "text": "「今天各自去做自己的事情，晚上見面再交換心得。」",
+          "result": "你們各自參與活動，晚上互相分享。",
+          "background": "club",
+          "emotion": "neutral",
+          "profile": "self",
+          "pole": "I"
+        }
+      ]
+    },
+    {
+      "id": "I18",
+      "chapter": 4,
+      "title": "你給我的，真的是我想要的嗎？",
+      "scene": "晚上 19:14，校園餐廳",
+      "background": "canteen",
+      "location": "校園餐廳",
+      "mode": "story",
+      "text": [
+        "之前的誤會已經談開，對方也照約定改善行為。「最近好多事，我想另外做一點東西讓你開心。我可以整理幾張我們的回憶，也可以幫你處理之前說一直沒空做的小事。你最近哪一種比較有感？」"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「我想看看你記得的那些時刻。」",
+          "result": "對方隔天帶來一張寫滿共同回憶的短卡片。",
+          "background": "canteen",
+          "emotion": "comfort",
+          "profile": "ideal",
+          "pole": "R"
+        },
+        {
+          "id": "B",
+          "text": "「我現在更會感受到，能一起處理生活上的事情這份心意。」",
+          "result": "對方經你同意協助完成一件生活小事。",
+          "background": "canteen",
+          "emotion": "neutral",
+          "profile": "ideal",
+          "pole": "P"
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "chapter": 4,
+      "title": "不說話的陪伴，或者自己的節奏",
+      "scene": "星期三 16:40，圖書館入口",
+      "background": "library",
+      "location": "圖書館",
+      "mode": "story",
+      "text": [
+        "期末前你們都有個人的事情要完成。兩套安排時間相同，都可以專心，不牽涉對方監督或協助。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「我們就一起找個地方各做各的吧，中間休息還能見到你。」",
+          "result": "你們安靜地坐在同一張桌子上，各自工作。",
+          "background": "library",
+          "emotion": "neutral",
+          "profile": "self",
+          "pole": "T"
+        },
+        {
+          "id": "B",
+          "text": "「我想照自己的習慣找地方做事，整理好之後再一起吃飯。」",
+          "result": "你們各自完成進度，稍後碰面。",
+          "background": "library",
+          "emotion": "neutral",
+          "profile": "self",
+          "pole": "I"
+        }
+      ]
+    },
+    {
+      "id": "I19",
+      "chapter": 4,
+      "title": "期末終於結束了！",
+      "scene": "星期五 16:50，操場長椅，暖色夕陽",
+      "background": "track",
+      "location": "操場",
+      "mode": "story",
+      "text": [
+        "「終於放假了。」對方笑著說，「我們有半天可以出去！我可以安排一個以前沒體驗過的地方，或找個交通方便的地方好好休息、吃飯，順便把放假的行程理一理。預算都可以。」"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「我想你帶我去體驗一件新的事，一起留下放假第一天的回憶。」",
+          "result": "兩人前往小展演，等夜幕降臨，街上亮起了暖色燈光。",
+          "background": "street",
+          "emotion": "happy",
+          "profile": "ideal",
+          "pole": "R"
+        },
+        {
+          "id": "B",
+          "text": "「比較想你安排舒適、好到達的地方，讓今天不用太累，也能把接下來的生活安排好。」",
+          "result": "兩人選一間安靜餐廳，吃飯休息。",
+          "background": "restaurant",
+          "emotion": "comfort",
+          "profile": "ideal",
+          "pole": "P"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "chapter": 4,
+      "title": "第一次想去更遠一點",
+      "scene": "星期六，咖啡館的地圖與暑假空檔",
+      "background": "cafe",
+      "location": "咖啡館",
+      "mode": "story",
+      "text": [
+        "你們開始討論有一天一起進行兩日的小旅行。兩人都感興趣，時間、預算、交通及休息安排可以妥善處理，沒有任何一方必須同房或做不願意的事。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「既然我們都想去，也都能安排，不然找近期的時間好好規劃？」",
+          "result": "你們先看日期，尚未直接下訂。",
+          "background": "cafe",
+          "emotion": "happy",
+          "profile": "self",
+          "pole": "F"
+        },
+        {
+          "id": "B",
+          "text": "「這對我算是新的關係階段。我想再多累積一些相處經驗，以後再安排。」",
+          "result": "你們先留著旅行清單，不急著定日子。",
+          "background": "cafe",
+          "emotion": "comfort",
+          "profile": "self",
+          "pole": "G"
+        }
+      ]
+    },
+    {
+      "id": "I04",
+      "chapter": 4,
+      "title": "重新看向下一階段",
+      "scene": "校園步道，兩人已經能如常談話",
+      "background": "path",
+      "location": "校園步道",
+      "mode": "story",
+      "text": [
+        "「之前我們慢慢把問題說清楚了。我也開始想，之後如果你願意，要不要有一天跟我最親近的家人一起吃頓飯？不必現在決定，也不是用見家人來證明什麼。」對方說。",
+        "你確實有興趣，兩種進度都可接受。你更在意伴侶會怎麼掌握這個新階段的時機。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「我會喜歡你在雙方都願意時，早一點找個合適機會提出這個安排。」",
+          "result": "對方說想先確認你的意願，再一起看可行的日期。",
+          "background": "path",
+          "emotion": "happy",
+          "profile": "ideal",
+          "pole": "F"
+        },
+        {
+          "id": "B",
+          "text": "「我希望你先讓關係再穩定一些，等我們都更自在的時候再提出。」",
+          "result": "對方把這件事保留到適合的時點。",
+          "background": "path",
+          "emotion": "comfort",
+          "profile": "ideal",
+          "pole": "G"
+        }
+      ]
+    },
+    {
+      "id": "P01",
+      "chapter": 4,
+      "title": "我們還願意繼續了解彼此嗎？",
+      "scene": "星期日 18:18，咖啡館",
+      "background": "cafe",
+      "location": "咖啡館",
+      "mode": "story",
+      "text": [
+        "「我不知道我們以後會不會還有意見不一樣的事情，但至少我開始知道你在意的是什麼了。」"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「如果我們都願意，我想繼續和你一起努力。」",
+          "result": "兩人輕輕碰杯。",
+          "background": "cafe",
+          "emotion": "neutral",
+          "field": "relationMood",
+          "value": "continue"
+        },
+        {
+          "id": "B",
+          "text": "「我需要一些時間，整理自己真正想要的關係。」",
+          "result": "對方說：「好，我們不用現在就給答案。」",
+          "background": "cafe",
+          "emotion": "neutral",
+          "field": "relationMood",
+          "value": "reflect"
+        }
+      ],
+      "chapterEnd": "筆記本中的眼神愈加清晰。「我們總以為，只要足夠喜歡，就能自然而然地了解對方。後來才發現，愛一個人，也需要學習。」"
+    },
+    {
+      "id": "S10",
+      "chapter": 5,
+      "title": "沒有課表的暑假",
+      "scene": "星期一 15:42，咖啡館",
+      "background": "cafe",
+      "location": "咖啡館",
+      "mode": "story",
+      "text": [
+        "「以前至少每個星期都會在課堂見面，現在好像要特別安排才見得到。」對方說。",
+        "你們開始盤點各自已經確定的活動。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「如果雙方都可以，我想保留一些固定的見面或通話時間，就算暑假也繼續分享生活。」",
+          "result": "行事曆上留下可調整的共同時段。",
+          "background": "cafe",
+          "emotion": "happy",
+          "profile": "self",
+          "pole": "T"
+        },
+        {
+          "id": "B",
+          "text": "「我想我們先按照各自的安排生活，有想一起做的事再約。」",
+          "result": "你們各自寫下行程，保留自主管理時間的彈性。",
+          "background": "cafe",
+          "emotion": "neutral",
+          "profile": "self",
+          "pole": "I"
+        }
+      ],
+      "conditionalIntro": {
+        "field": "relationMood",
+        "value": "reflect",
+        "text": "你們留了一些時間給彼此，之後同意再坐下來談。你們還沒有決定關係的下一步，先從「如果我們繼續相處」的可能性開始。"
+      }
+    },
+    {
+      "id": "I10",
+      "chapter": 5,
+      "title": "你也有自己想去的地方",
+      "scene": "星期三 20:42，宿舍",
+      "background": "dorm",
+      "location": "宿舍",
+      "mode": "chat",
+      "text": [
+        "你收到一份期待已久、地點在另一個城市的暑期活動通知。你告訴對方。",
+        "「真的假的！！恭喜你欸！我可以有空去看看你的新生活，也可以讓你專心體驗這段時間，等你回來再聊。」",
+        "兩種安排都可行。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「我會很喜歡你有空就來看看我，或者固定跟我交換新生活的故事。」",
+          "result": "對方提出幾個彼此可以再確認的時間。",
+          "background": "dorm",
+          "emotion": "happy",
+          "profile": "ideal",
+          "pole": "T"
+        },
+        {
+          "id": "B",
+          "text": "「我希望你也去體驗自己的新生活，回來之後我們再交換故事。」",
+          "result": "對方為你加油，保留各自安排的空間。",
+          "background": "dorm",
+          "emotion": "neutral",
+          "profile": "ideal",
+          "pole": "I"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "chapter": 5,
+      "title": "我也想讓你認識我的家人",
+      "scene": "星期六 12:31，餐廳",
+      "background": "restaurant",
+      "location": "餐廳",
+      "mode": "story",
+      "text": [
+        "家人問起最近的生活，你掛斷後突然想到：如果彼此都願意，有一天也可以讓對方認識自己重要的人。對方不要求你立刻介紹，並表示有機會很樂意幫忙配合。兩種安排都合適。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「其實我也滿想讓家人早點認識你，下次找個自然的機會吧。」",
+          "result": "兩人先聊聊你家人的習慣，尚未安排任何對你不舒服的行程。",
+          "background": "restaurant",
+          "emotion": "happy",
+          "profile": "self",
+          "pole": "F"
+        },
+        {
+          "id": "B",
+          "text": "「這對我來說是另一個階段，我還是想多一些相處時間，再介紹給家人。」",
+          "result": "對方尊重你的步調，話題轉回午餐。",
+          "background": "restaurant",
+          "emotion": "comfort",
+          "profile": "self",
+          "pole": "G"
+        }
+      ]
+    },
+    {
+      "id": "I05",
+      "chapter": 5,
+      "title": "會不會走向同一個未來？",
+      "scene": "星期日 16:16，校園步道，遠處正在拍畢業照",
+      "background": "path",
+      "location": "校園步道",
+      "mode": "story",
+      "text": [
+        "你們聊起畢業、工作、想居住的地方。雖然未來還有許多不確定，但雙方都有意願理解：關係會如何隨人生階段發展。",
+        "對方說：「我們可以比較早開始談下一個關係階段，例如有沒有想過畢業後更正式地參與彼此的生活。也可以先用更多時間了解彼此，等以後再討論。不用現在作承諾。」"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「我欣賞你願意早一點主動提起這些關係上的可能性。」",
+          "result": "對方邀請你再找時間交換兩人對未來階段的想像，不要求確定結果。",
+          "background": "path",
+          "emotion": "confused",
+          "profile": "ideal",
+          "pole": "F"
+        },
+        {
+          "id": "B",
+          "text": "「我喜歡你願意先讓熟悉與信任慢慢累積，等彼此更準備好才提出下一步。」",
+          "result": "對方不催促，兩人繼續聊各自的生活方向。",
+          "background": "path",
+          "emotion": "neutral",
+          "profile": "ideal",
+          "pole": "G"
+        }
+      ]
+    },
+    {
+      "id": "S20",
+      "chapter": 5,
+      "title": "離開前的一個下午",
+      "scene": "星期二下午，校門口，暑假行李清單",
+      "background": "gate",
+      "location": "校門",
+      "mode": "story",
+      "text": [
+        "短暫分隔兩地前，你們只有一小段最後的共同空閒。兩人都可以稍後完成行程安排，現在有兩種同樣可行的活動。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「去第一次相遇的地方看看吧，想留一點屬於我們的回憶。」",
+          "result": "你們散步、拍照，在夕陽下坐一會兒。",
+          "background": "library",
+          "emotion": "neutral",
+          "profile": "self",
+          "pole": "R"
+        },
+        {
+          "id": "B",
+          "text": "「這次先一起把接下來的交通、見面安排確定一下吧，之後比較不用擔心。」",
+          "result": "你們找到安靜座位確認實際需求，也留下了一些空閒。",
+          "background": "cafe",
+          "emotion": "neutral",
+          "profile": "self",
+          "pole": "P"
+        }
+      ]
+    },
+    {
+      "id": "I20",
+      "chapter": 5,
+      "title": "放進行李裡的心意",
+      "scene": "次日傍晚，校園長椅",
+      "background": "path",
+      "location": "校園步道",
+      "mode": "story",
+      "text": [
+        "對方拿著一個小袋子。「我想送你一樣東西，帶去新的地方。兩種都在我預算裡，可以挑個有我們回憶的東西，或者你接下來剛好用得上的物品。」"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「我想收到能在想起你的時候拿出來看的東西。」",
+          "result": "對方送出共同回憶的照片／手寫小卡，沒有要求你必須每天看。",
+          "background": "path",
+          "emotion": "happy",
+          "profile": "ideal",
+          "pole": "R"
+        },
+        {
+          "id": "B",
+          "text": "「我比較想要你想到我接下來的日常會需要什麼。」",
+          "result": "對方準備實用小物，附上短短的祝福。",
+          "background": "path",
+          "emotion": "happy",
+          "profile": "ideal",
+          "pole": "P"
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "chapter": 5,
+      "title": "如果有一天，遇見另一個心動的人",
+      "scene": "星期二 21:15，便利商店旁的座位",
+      "background": "store",
+      "location": "便利商店",
+      "mode": "chat",
+      "text": [
+        "你們在便利商店旁滑手機，看到一則關於感情界線的討論。",
+        "「有伴侶後卻發現自己對另一個人有了好感，這樣算不算出軌？」",
+        "對方說：「人沒辦法完全控制每次出現的感受，但可以選擇自己的行為。你覺得什麼情況才真正越過界線？」"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "刻意與他人發展具有曖昧意味的互動。",
+          "result": "對方聽完：「這些事情，真的不能只靠自己猜對方的標準。」",
+          "background": "store",
+          "emotion": "neutral",
+          "field": "commitmentBoundaries",
+          "value": "ambiguous_interaction"
+        },
+        {
+          "id": "B",
+          "text": "背著伴侶進行欺騙或隱瞞，發展親密關係。",
+          "result": "對方聽完：「這些事情，真的不能只靠自己猜對方的標準。」",
+          "background": "store",
+          "emotion": "neutral",
+          "field": "commitmentBoundaries",
+          "value": "deception"
+        },
+        {
+          "id": "C",
+          "text": "違反雙方事先建立的感情承諾或約定。",
+          "result": "對方聽完：「這些事情，真的不能只靠自己猜對方的標準。」",
+          "background": "store",
+          "emotion": "neutral",
+          "field": "commitmentBoundaries",
+          "value": "broken_agreement"
+        },
+        {
+          "id": "D",
+          "text": "想依情境討論，單靠這個情境還不容易確定。",
+          "result": "對方聽完：「這些事情，真的不能只靠自己猜對方的標準。」",
+          "background": "store",
+          "emotion": "neutral",
+          "field": "commitmentBoundaries",
+          "value": "uncertain"
+        }
+      ],
+      "multi": true
+    },
+    {
+      "id": "I15",
+      "chapter": 5,
+      "title": "我們的空檔對不上",
+      "scene": "星期四 18:45，校園天台入口",
+      "background": "roof",
+      "location": "天台",
+      "mode": "chat",
+      "text": [
+        "你們發現原本以為有空的某個週末，其實安排衝突。對方說：「我有點在意我們沒有對好時間，但我想知道你怎麼想。」",
+        "你們都能在今天好好談，也能在明天的約定時間再談。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「如果你發現這種問題，直接找我討論會比較好。我們現在看看怎麼調整。」",
+          "result": "對方立刻把時間表攤開，兩人一起確認可行性。",
+          "background": "roof",
+          "emotion": "confused",
+          "profile": "ideal",
+          "pole": "C"
+        },
+        {
+          "id": "B",
+          "text": "「你可以先確認自己的時間，再約我明天一起談，我會比較舒服。」",
+          "result": "對方整理安排，明天如約商量。",
+          "background": "roof",
+          "emotion": "comfort",
+          "profile": "ideal",
+          "pole": "B"
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "chapter": 5,
+      "title": "一個沒有準備好的答案",
+      "scene": "星期五 18:07，天台",
+      "background": "roof",
+      "location": "天台",
+      "mode": "story",
+      "text": [
+        "你們再次聊起未來。",
+        "「我不知道以後真的會怎麼樣，也不想隨便答應一個我不一定能做到的未來。」對方說。「可是我不想因為不知道，就完全不去嘗試。」",
+        "你有一些想法還沒說出口。"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「我們今天再聊一點吧，不一定要有結論，但我想讓你了解我的想法。」",
+          "result": "夕陽逐漸落下，你們談了各自的期待。",
+          "background": "roof",
+          "emotion": "neutral",
+          "profile": "self",
+          "pole": "C"
+        },
+        {
+          "id": "B",
+          "text": "「讓我們各自想清楚真正想要什麼，約下次見面再談，好不好？」",
+          "result": "兩人約定一個時間，之後如約見面。",
+          "background": "roof",
+          "emotion": "neutral",
+          "profile": "self",
+          "pole": "B"
+        }
+      ]
+    },
+    {
+      "id": "REVEAL",
+      "chapter": 5,
+      "title": "回到故事開始的地方",
+      "scene": "星期日 17:42，圖書館",
+      "background": "library",
+      "location": "圖書館",
+      "mode": "story",
+      "text": [
+        "你再次回到那個熟悉的角落。深紅色筆記本裡，裝著那些相遇、笑聲、誤會與重新開口的時刻。只剩最後一頁。",
+        "「原來你在這裡。」",
+        "你轉過身。",
+        "這一次，夕陽沒有遮住對方的臉。"
+      ],
+      "options": []
+    },
+    {
+      "id": "P02",
+      "chapter": 5,
+      "title": "最後一頁",
+      "scene": "黃昏，圖書館",
+      "background": "library",
+      "location": "圖書館",
+      "mode": "story",
+      "text": [
+        "對方走到你身旁：「你在寫什麼？」",
+        "筆記本最後一頁多了一行字：",
+        "如果可以重新選擇一次，\n你會怎麼寫下屬於自己的故事？"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "「未來還有很多不確定的事情，但如果我們都願意，我想繼續一起走下去。」",
+          "result": "對方安靜地聽完你的話。",
+          "background": "library",
+          "emotion": "neutral",
+          "field": "ending",
+          "value": "together"
+        },
+        {
+          "id": "B",
+          "text": "「我想再給自己一些時間，弄清楚我真正需要的是什麼。」",
+          "result": "對方安靜地聽完你的話。",
+          "background": "library",
+          "emotion": "neutral",
+          "field": "ending",
+          "value": "reflect"
+        },
+        {
+          "id": "C",
+          "text": "「謝謝你出現在我的生活中。不過接下來，我想走向屬於自己的方向。」",
+          "result": "對方安靜地聽完你的話。",
+          "background": "library",
+          "emotion": "neutral",
+          "field": "ending",
+          "value": "self"
+        }
+      ]
+    }
+  ],
+  "endings": {
+    "together": {
+      "title": "並肩走下去",
+      "text": [
+        "對方笑著回應：「那我們慢慢走吧。如果之後有不明白的事情，再一起說清楚。」",
+        "你們沒有許下永遠不會改變的承諾，也沒有保證未來不會再有爭吵。只是在此刻，仍然願意了解彼此。"
+      ],
+      "background": "gate"
+    },
+    "reflect": {
+      "title": "故事尚未完結",
+      "text": [
+        "「好啊，我們都不用急著找到答案。」",
+        "你們談好接下來需要的空間與再聯絡方式，沒有把等待當作必須履行的義務。",
+        "筆記本的最後一頁留有一段空白。這段故事或許還沒有真正結束。"
+      ],
+      "background": "library"
+    },
+    "self": {
+      "title": "一個人的新篇章",
+      "text": [
+        "你們談了很久。即使有些不捨，最後仍決定尊重彼此的選擇。",
+        "你獨自走在熟悉的校園路上，再一次翻開預言書。原來有些相遇，即使無法陪伴彼此走到最後，也能讓人更加理解自己。"
+      ],
+      "background": "path"
+    }
+  },
+  "epilogue": [
+    "筆記本裡的文字慢慢化為兩張人物插畫。",
+    "其中一張，是你一路尋找的心動對象；另一張，是屬於你自己的戀愛人格。",
+    "你以為你正在尋找心動的那個人，\n卻在描繪對方的過程中，逐漸看清了自己。"
+  ],
+  "locations": {
+    "library": "圖書館",
+    "classroom": "教室",
+    "corridor": "教學大樓",
+    "canteen": "校園餐廳",
+    "dorm": "宿舍",
+    "track": "操場",
+    "cafe": "咖啡館",
+    "market": "夕陽市集",
+    "path": "校園步道",
+    "street": "商店街",
+    "store": "便利商店",
+    "cinema": "電影院",
+    "rain": "雨天走廊",
+    "club": "社團",
+    "restaurant": "餐廳",
+    "gate": "校門",
+    "roof": "天台",
+    "exhibition": "展覽",
+    "photobooth": "拍貼機",
+    "cafe-night": "夜晚咖啡館"
+  }
+}
