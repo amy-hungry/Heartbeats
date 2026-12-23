@@ -1,0 +1,977 @@
+{
+  "schemaVersion": "1.0",
+  "project": "Heartbeats｜心動預言書",
+  "language": "zh-TW",
+  "status": "原創測驗設定初稿；尚未經心理計量驗證",
+  "notice": "動物習性用於創作靈感；人類戀愛特質為原創擬人化設計，不可視為動物行為的直接心理推論、心理診斷或配對適合度的保證。所有人格皆須遵守同意、尊重及雙方共識。",
+  "dimensions": [
+    {
+      "id": "pace",
+      "name": "關係推進速度",
+      "poles": [
+        {
+          "code": "F",
+          "name": "快進型",
+          "english": "Fast",
+          "definition": "心意明確且雙方同意時，傾向較早推進關係。"
+        },
+        {
+          "code": "G",
+          "name": "漸進型",
+          "english": "Gradual",
+          "definition": "傾向先累積相處經驗、信任與了解，再推進關係。"
+        }
+      ]
+    },
+    {
+      "id": "closeness",
+      "name": "綜合親密距離",
+      "poles": [
+        {
+          "code": "T",
+          "name": "相伴型",
+          "english": "Together",
+          "definition": "偏好較多陪伴、生活分享與共同活動。"
+        },
+        {
+          "code": "I",
+          "name": "獨立型",
+          "english": "Independent",
+          "definition": "偏好在關係中保有個人空間、節奏及生活重心。"
+        }
+      ]
+    },
+    {
+      "id": "conflictTiming",
+      "name": "衝突處理時機",
+      "poles": [
+        {
+          "code": "C",
+          "name": "直面型",
+          "english": "Confront",
+          "definition": "在雙方願意且可以平靜交流時，傾向儘早討論問題。"
+        },
+        {
+          "code": "B",
+          "name": "緩衝型",
+          "english": "Buffer",
+          "definition": "傾向先整理情緒與想法，並約定稍後再談。"
+        }
+      ]
+    },
+    {
+      "id": "orientation",
+      "name": "戀愛取向",
+      "poles": [
+        {
+          "code": "R",
+          "name": "浪漫型",
+          "english": "Romantic",
+          "definition": "需求出現取捨時，較優先考量心動、情感體驗、共同回憶與儀式感。"
+        },
+        {
+          "code": "P",
+          "name": "務實型",
+          "english": "Practical",
+          "definition": "需求出現取捨時，較優先考量生活條件、可行性、實際互動及長期規劃。"
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "profiles": [
+      "self",
+      "ideal"
+    ],
+    "itemsPerDimensionPerProfile": 5,
+    "pointsPerItem": 1,
+    "itemsPerProfile": 20,
+    "totalScoredChoices": 40,
+    "codeOrder": [
+      "pace",
+      "closeness",
+      "conflictTiming",
+      "orientation"
+    ],
+    "method": "每個情境的自身與理想伴侶選擇分開記錄；每題只為一端加1分。完成所有題目後，每維選擇得分較高的字母，依固定順序組成四碼；每端比例為得分/5×100%，不表示心理測量準確率。缺少任何答案時不輸出完整人格。外貌選擇與結局不計分。"
+  },
+  "assetStatus": "已確認復古像素圖鑑風格；尚未切分獨立角色圖。plannedSpritePath 為預定路徑，不代表檔案已存在。",
+  "typeByCode": {
+    "FTCR": {
+      "code": "FTCR",
+      "name": "熱情黃金獵犬",
+      "animal": "黃金獵犬",
+      "animalEnglish": "Golden Retriever",
+      "titleEnglish": "The Enthusiastic Lover",
+      "quote": "喜歡你這件事，根本沒有藏起來的必要吧！",
+      "animalInspiration": {
+        "description": "親人、活潑、社交性強，喜愛與人共同活動及合作。",
+        "referenceUrl": "https://www.akc.org/expert-advice/dog-breeds/golden-retriever-right-for-you/"
+      },
+      "description": "你從不吝嗇表達喜歡，一旦遇見值得靠近的人便願意踏出下一步。你重視共同創造快樂，相信平凡的日常也能因對方而特別。",
+      "relationshipBehavior": {
+        "meeting": "主動開啟話題，創造下一次見面的機會。",
+        "ambiguity": "喜歡分享日常，讓對方明顯感受到自己的心意。",
+        "dating": "重視陪伴、紀念日及生活中的小驚喜。",
+        "conflict": "希望當下溝通，不喜歡帶著誤會過夜。"
+      },
+      "needsAndTriggers": [
+        {
+          "need": "熱情得到回應",
+          "trigger": "長期得不到回覆"
+        },
+        {
+          "need": "被肯定與重視",
+          "trigger": "付出被視為理所當然"
+        },
+        {
+          "need": "一起創造回憶",
+          "trigger": "共同活動總被拒絕"
+        },
+        {
+          "need": "坦誠溝通",
+          "trigger": "問題始終不願討論"
+        }
+      ],
+      "blindSpot": "有時太急著靠近，忽略彼此步調不同，也可能將獨處誤解為感情降溫。",
+      "growth": "愛不一定要用相同的方式回應，給予空間也是一種溫柔。",
+      "visual": {
+        "prop": "拍立得相機",
+        "palette": [
+          {
+            "name": "暖陽金",
+            "hex": "#F4C568"
+          },
+          {
+            "name": "奶油白",
+            "hex": "#FFF3DB"
+          },
+          {
+            "name": "珊瑚橘",
+            "hex": "#EE9776"
+          }
+        ],
+        "direction": "陽光、坦率、明亮眼神",
+        "plannedSpritePath": "assets/animals/FTCR.png"
+      }
+    },
+    "FTCP": {
+      "code": "FTCP",
+      "name": "直球暹羅貓",
+      "animal": "暹羅貓",
+      "animalEnglish": "Siamese",
+      "titleEnglish": "The Straightforward Lover",
+      "quote": "喜歡就說喜歡，有問題就一起解決，幹嘛猜來猜去？",
+      "animalInspiration": {
+        "description": "活潑、親人、經常以叫聲表達需求，會主動尋求互動。",
+        "referenceUrl": "https://cfa.org/breed/siamese/"
+      },
+      "description": "你是感情中的直球選手，喜歡明確表達心意。比起甜言蜜語，更重視能否將彼此納入生活並一起面對大小事。",
+      "relationshipBehavior": {
+        "meeting": "主動聊天，了解對方的興趣與價值觀。",
+        "ambiguity": "不喜歡長時間停留在模糊不清的關係。",
+        "dating": "參與彼此日常，以實際行動經營感情。",
+        "conflict": "希望立即釐清問題，找出雙方接受的方式。"
+      },
+      "needsAndTriggers": [
+        {
+          "need": "明確的關係定位",
+          "trigger": "長期曖昧不清"
+        },
+        {
+          "need": "實際承諾",
+          "trigger": "只說不做"
+        },
+        {
+          "need": "坦率溝通",
+          "trigger": "有話不說、要求猜測"
+        },
+        {
+          "need": "日常陪伴",
+          "trigger": "長期缺乏實質互動"
+        }
+      ],
+      "blindSpot": "太專注於解決問題，可能忽略對方此刻需要的是安慰。",
+      "growth": "不是所有情緒都需要立刻解決，有時候理解比答案更重要。",
+      "visual": {
+        "prop": "行事曆",
+        "palette": [
+          {
+            "name": "寶石藍",
+            "hex": "#608BB5"
+          },
+          {
+            "name": "焦糖棕",
+            "hex": "#87624E"
+          },
+          {
+            "name": "象牙白",
+            "hex": "#F1E5D2"
+          }
+        ],
+        "direction": "聰明、直率、可靠、藍眼與重點色",
+        "plannedSpritePath": "assets/animals/FTCP.png"
+      }
+    },
+    "FTBR": {
+      "code": "FTBR",
+      "name": "甜心小爪水獺",
+      "animal": "亞洲小爪水獺",
+      "animalEnglish": "Asian Small-clawed Otter",
+      "titleEnglish": "The Playful Lover",
+      "quote": "只要跟你在一起，連無聊的事情都變得好有趣！",
+      "animalInspiration": {
+        "description": "群居、活潑好奇，會與同伴玩耍、探索並以多種聲音保持聯繫。",
+        "referenceUrl": "https://nationalzoo.si.edu/animals/news/meet-asian-small-clawed-otter-adorable-and-social-carnivore"
+      },
+      "description": "你善於發掘日常樂趣，喜歡共同體驗、分享小事及專屬笑話。氣氛緊張時，希望先緩和情緒再好好談談。",
+      "relationshipBehavior": {
+        "meeting": "透過玩笑及共同興趣拉近距離。",
+        "ambiguity": "分享迷因、照片，找理由見面。",
+        "dating": "探索新餐廳、小旅行及共同回憶。",
+        "conflict": "暫停爭論，雙方平靜後再溝通。"
+      },
+      "needsAndTriggers": [
+        {
+          "need": "有趣親密的日常",
+          "trigger": "分享總被敷衍"
+        },
+        {
+          "need": "雙向情緒回應",
+          "trigger": "感受被輕視"
+        },
+        {
+          "need": "共同新鮮感",
+          "trigger": "長期缺乏互動"
+        },
+        {
+          "need": "整理情緒的時間",
+          "trigger": "被迫在激動時立即溝通"
+        }
+      ],
+      "blindSpot": "可能用玩笑掩飾委屈，遲遲不提出困擾自己的問題。",
+      "growth": "真正親密的關係，不只容得下快樂，也容得下彼此的不快樂。",
+      "visual": {
+        "prop": "小石頭",
+        "palette": [
+          {
+            "name": "可可棕",
+            "hex": "#987257"
+          },
+          {
+            "name": "湖水藍",
+            "hex": "#85C9CF"
+          },
+          {
+            "name": "蜜桃粉",
+            "hex": "#F3B8AC"
+          }
+        ],
+        "direction": "俏皮、甜蜜、圓眼、自然的活潑姿態",
+        "plannedSpritePath": "assets/animals/FTBR.png"
+      }
+    },
+    "FTBP": {
+      "code": "FTBP",
+      "name": "隨和水豚",
+      "animal": "水豚",
+      "animalEnglish": "Capybara",
+      "titleEnglish": "The Easygoing Lover",
+      "quote": "不一定要去哪裡，只要今天有你就好了。",
+      "animalInspiration": {
+        "description": "高度群居，與同伴共同休息及活動，透過聲音維持群體聯繫。",
+        "referenceUrl": "https://www.marwell.org.uk/animals/capybara/"
+      },
+      "description": "你不需要轟轟烈烈的愛情，更喜歡有人陪你吃飯、散步及分享生活。舒服自在的相處就是幸福。",
+      "relationshipBehavior": {
+        "meeting": "自然建立連結，不刻意製造距離。",
+        "ambiguity": "逐漸將對方融入日常。",
+        "dating": "享受穩定而自在的陪伴。",
+        "conflict": "先緩和氣氛，再尋找實際解方。"
+      },
+      "needsAndTriggers": [
+        {
+          "need": "舒服自在的相處",
+          "trigger": "過度戲劇化的衝突"
+        },
+        {
+          "need": "穩定陪伴",
+          "trigger": "長期忽冷忽熱"
+        },
+        {
+          "need": "日常默契",
+          "trigger": "被迫證明愛意"
+        }
+      ],
+      "blindSpot": "可能過於隨和，為維持和平而忽略自己的需求。",
+      "growth": "好相處不代表什麼都要接受，你也可以擁有自己的原則。",
+      "visual": {
+        "prop": "熱茶",
+        "palette": [
+          {
+            "name": "奶茶棕",
+            "hex": "#B99B7D"
+          },
+          {
+            "name": "鼠尾草綠",
+            "hex": "#A8B69A"
+          },
+          {
+            "name": "燕麥白",
+            "hex": "#EDE3D1"
+          }
+        ],
+        "direction": "慵懶、平靜、方圓口鼻、療癒",
+        "plannedSpritePath": "assets/animals/FTBP.png"
+      }
+    },
+    "FICR": {
+      "code": "FICR",
+      "name": "自由蜂鳥",
+      "animal": "安氏蜂鳥",
+      "animalEnglish": "Anna's Hummingbird",
+      "titleEnglish": "The Free-Spirited Lover",
+      "quote": "我想和你一起飛，而不是為了愛你而停下來。",
+      "animalInspiration": {
+        "description": "飛行敏捷、有領域性，雄鳥會藉由華麗飛行展演求偶。",
+        "referenceUrl": "https://www.allaboutbirds.org/guide/Annas_Hummingbird/lifehistory"
+      },
+      "description": "你勇於追求心動，喜歡探索人生的可能性。希望愛情帶來更多精彩體驗，並在自由中堅定選擇彼此。",
+      "relationshipBehavior": {
+        "meeting": "對有興趣的人主動出擊。",
+        "ambiguity": "喜歡充滿新鮮感的約會。",
+        "dating": "熱衷創造回憶，同時保有自己的生活。",
+        "conflict": "直接表達想法，不讓問題懸而未決。"
+      },
+      "needsAndTriggers": [
+        {
+          "need": "自由與信任",
+          "trigger": "過度監控行蹤"
+        },
+        {
+          "need": "戀愛新鮮感",
+          "trigger": "被要求放棄興趣"
+        },
+        {
+          "need": "坦率溝通",
+          "trigger": "用冷漠代替溝通"
+        }
+      ],
+      "blindSpot": "有時太專注自身步調，忘記伴侶需要穩定回應。",
+      "growth": "自由與承諾並不衝突，主動給予安全感不代表失去自我。",
+      "visual": {
+        "prop": "旅行明信片",
+        "palette": [
+          {
+            "name": "翡翠綠",
+            "hex": "#459D89"
+          },
+          {
+            "name": "玫瑰紅",
+            "hex": "#D96D92"
+          },
+          {
+            "name": "天空藍",
+            "hex": "#A7DCE8"
+          }
+        ],
+        "direction": "靈巧、展翅、虹彩喉部",
+        "plannedSpritePath": "assets/animals/FICR.png"
+      }
+    },
+    "FICP": {
+      "code": "FICP",
+      "name": "行動派阿比西尼亞貓",
+      "animal": "阿比西尼亞貓",
+      "animalEnglish": "Abyssinian",
+      "titleEnglish": "The Independent Achiever",
+      "quote": "我希望我們能一起變好，而不只是待在一起。",
+      "animalInspiration": {
+        "description": "聰明、活躍、好奇，喜歡探索環境；親人但往往不長時間停留在人的腿上。",
+        "referenceUrl": "https://cfa.org/breed/abyssinian/"
+      },
+      "description": "你有清楚的生活方向，也願意主動追求喜歡的人。欣賞有自己想法的伴侶，希望互相支持及並肩成長。",
+      "relationshipBehavior": {
+        "meeting": "主動了解興趣與價值觀。",
+        "ambiguity": "不喜歡反覆猜測。",
+        "dating": "重視各自目標與共同成長。",
+        "conflict": "釐清問題，提出具體解決方案。"
+      },
+      "needsAndTriggers": [
+        {
+          "need": "相互尊重",
+          "trigger": "被過度干涉"
+        },
+        {
+          "need": "並肩成長",
+          "trigger": "被要求放棄個人目標"
+        },
+        {
+          "need": "有效溝通",
+          "trigger": "反覆逃避同一問題"
+        }
+      ],
+      "blindSpot": "容易將感情問題當成任務，忽略情緒的重要性。",
+      "growth": "戀愛不一定要有效率，有時停下來傾聽，就是最重要的事情。",
+      "visual": {
+        "prop": "筆記本",
+        "palette": [
+          {
+            "name": "赤銅棕",
+            "hex": "#B86F45"
+          },
+          {
+            "name": "墨綠色",
+            "hex": "#47695B"
+          },
+          {
+            "name": "琥珀金",
+            "hex": "#E2B45E"
+          }
+        ],
+        "direction": "自信、機靈、大耳、赤銅色短毛",
+        "plannedSpritePath": "assets/animals/FICP.png"
+      }
+    },
+    "FIBR": {
+      "code": "FIBR",
+      "name": "百變章魚",
+      "animal": "北太平洋巨型章魚",
+      "animalEnglish": "Giant Pacific Octopus",
+      "titleEnglish": "The Creative Lover",
+      "quote": "我有好多面，而你會慢慢認識每一個我。",
+      "animalInspiration": {
+        "description": "能改變體色、使用隱蔽空間，具有探索與解決問題的能力。",
+        "referenceUrl": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/giant-pacific-octopus"
+      },
+      "description": "你的內心充滿想像力，喜歡不按牌理出牌的浪漫。可以熱情投入感情，但仍需要空間消化情緒。",
+      "relationshipBehavior": {
+        "meeting": "展現古靈精怪的一面。",
+        "ambiguity": "創造充滿巧思的驚喜。",
+        "dating": "享受親密，也享受獨處與創作。",
+        "conflict": "退回自己的世界，想清楚後再溝通。"
+      },
+      "needsAndTriggers": [
+        {
+          "need": "被理解接納",
+          "trigger": "被要求時刻保持相同狀態"
+        },
+        {
+          "need": "想像空間",
+          "trigger": "生活被過度限制"
+        },
+        {
+          "need": "情緒整理時間",
+          "trigger": "被逼迫立即表態"
+        }
+      ],
+      "blindSpot": "情緒變化有時難以察覺，可能讓伴侶不知如何靠近。",
+      "growth": "不必讓對方猜測你的每一種顏色，試著主動說明自己的感受。",
+      "visual": {
+        "prop": "調色盤",
+        "palette": [
+          {
+            "name": "夢幻紫",
+            "hex": "#A58ACB"
+          },
+          {
+            "name": "珊瑚粉",
+            "hex": "#ECA0AC"
+          },
+          {
+            "name": "深海藍",
+            "hex": "#527B99"
+          }
+        ],
+        "direction": "富有創意、自然八腕、紫珊瑚配色",
+        "plannedSpritePath": "assets/animals/FIBR.png"
+      }
+    },
+    "FIBP": {
+      "code": "FIBP",
+      "name": "奔馳獵豹",
+      "animal": "獵豹",
+      "animalEnglish": "Cheetah",
+      "titleEnglish": "The Goal-Oriented Lover",
+      "quote": "我可以很快奔向你，但也需要停下來喘口氣。",
+      "animalInspiration": {
+        "description": "擅長短距離高速奔跑，衝刺後需要休息恢復；部分個體偏向獨居。",
+        "referenceUrl": "https://animals.sandiegozoo.org/animals/cheetah"
+      },
+      "description": "你對喜歡的人有強大行動力，確認方向就願意投入，但希望感情不過度消耗精力，追求能互相支持的關係。",
+      "relationshipBehavior": {
+        "meeting": "主動創造認識機會。",
+        "ambiguity": "確認心意後採取行動。",
+        "dating": "重視生活品質、個人目標與責任。",
+        "conflict": "先恢復冷靜，再有條理地處理問題。"
+      },
+      "needsAndTriggers": [
+        {
+          "need": "尊重生活節奏",
+          "trigger": "被要求隨時待命"
+        },
+        {
+          "need": "穩定有效的互動",
+          "trigger": "長期無意義的爭吵"
+        },
+        {
+          "need": "適當休息空間",
+          "trigger": "疲憊時被迫處理情緒"
+        }
+      ],
+      "blindSpot": "太習慣獨自承擔，可能讓伴侶覺得自己不被需要。",
+      "growth": "不需要永遠保持強大，適時依靠伴侶也是一種信任。",
+      "visual": {
+        "prop": "跑鞋",
+        "palette": [
+          {
+            "name": "沙漠金",
+            "hex": "#D7B36C"
+          },
+          {
+            "name": "焦糖色",
+            "hex": "#AC7947"
+          },
+          {
+            "name": "炭黑色",
+            "hex": "#45413D"
+          }
+        ],
+        "direction": "俐落、自主、斑點與黑色淚痕",
+        "plannedSpritePath": "assets/animals/FIBP.png"
+      }
+    },
+    "GTCR": {
+      "code": "GTCR",
+      "name": "深情丹頂鶴",
+      "animal": "丹頂鶴",
+      "animalEnglish": "Red-crowned Crane",
+      "titleEnglish": "The Devoted Romantic",
+      "quote": "我不急著遇見愛情，但希望遇見的是值得珍惜的你。",
+      "animalInspiration": {
+        "description": "具有長期配對習性，透過同步舞蹈、鳴叫維持配偶連結。",
+        "referenceUrl": "https://www.columbuszoo.org/animals/red-crowned-crane"
+      },
+      "description": "你不輕易開始感情，一旦確認心意便認真經營，重視專屬儀式、共同回憶及坦誠面對問題。",
+      "relationshipBehavior": {
+        "meeting": "耐心觀察相處方式。",
+        "ambiguity": "逐步累積信任與情感連結。",
+        "dating": "重視紀念日、承諾及專屬回憶。",
+        "conflict": "透過深入對話修復關係。"
+      },
+      "needsAndTriggers": [
+        {
+          "need": "深刻情感連結",
+          "trigger": "認真被敷衍"
+        },
+        {
+          "need": "雙向投入",
+          "trigger": "長期單方面付出"
+        },
+        {
+          "need": "共同回憶",
+          "trigger": "重要約定被忽視"
+        }
+      ],
+      "blindSpot": "可能對愛情抱有過於理想化的期待。",
+      "growth": "值得珍惜的愛情不一定完美，真正的浪漫也存在於日常的不完美。",
+      "visual": {
+        "prop": "手寫情書",
+        "palette": [
+          {
+            "name": "珍珠白",
+            "hex": "#F4F1EB"
+          },
+          {
+            "name": "丹紅色",
+            "hex": "#BA4D50"
+          },
+          {
+            "name": "墨黑色",
+            "hex": "#37373D"
+          }
+        ],
+        "direction": "優雅、白羽、黑頸、紅冠",
+        "plannedSpritePath": "assets/animals/GTCR.png"
+      }
+    },
+    "GTCP": {
+      "code": "GTCP",
+      "name": "守護企鵝",
+      "animal": "非洲企鵝",
+      "animalEnglish": "African Penguin",
+      "titleEnglish": "The Dependable Lover",
+      "quote": "我不一定最會說情話，但答應你的事情，我會努力做到。",
+      "animalInspiration": {
+        "description": "具有長期配對習性，伴侶輪流孵蛋、共同照顧後代並以聲音聯繫。",
+        "referenceUrl": "https://www.torontozoo.com/animals/African%20penguin"
+      },
+      "description": "你相信愛情不只是一時心動，更在於能否長期對彼此負責。你需要時間確認信任，並以穩定行動證明心意。",
+      "relationshipBehavior": {
+        "meeting": "觀察對方是否可靠。",
+        "ambiguity": "持續相處以了解價值觀。",
+        "dating": "共同規劃生活，重視約定與責任。",
+        "conflict": "直接討論，共同承擔問題。"
+      },
+      "needsAndTriggers": [
+        {
+          "need": "可靠承諾",
+          "trigger": "反覆失約"
+        },
+        {
+          "need": "平等分擔責任",
+          "trigger": "付出被視為理所當然"
+        },
+        {
+          "need": "穩定關係",
+          "trigger": "刻意製造不安全感"
+        }
+      ],
+      "blindSpot": "太專注履行責任，可能忘記感情也需要情緒滋養。",
+      "growth": "除了讓人知道你值得依靠，也別忘了讓對方感受到被愛。",
+      "visual": {
+        "prop": "雨傘",
+        "palette": [
+          {
+            "name": "冰川藍",
+            "hex": "#A7CBDC"
+          },
+          {
+            "name": "午夜黑",
+            "hex": "#343E48"
+          },
+          {
+            "name": "雪白色",
+            "hex": "#F6F5F0"
+          }
+        ],
+        "direction": "可靠、黑白羽、眼上粉色皮膚",
+        "plannedSpritePath": "assets/animals/GTCP.png"
+      }
+    },
+    "GTBR": {
+      "code": "GTBR",
+      "name": "細膩兔子",
+      "animal": "歐洲兔",
+      "animalEnglish": "European Rabbit",
+      "titleEnglish": "The Gentle Romantic",
+      "quote": "可以慢慢靠近我嗎？我想確定這份溫柔是真的。",
+      "animalInspiration": {
+        "description": "具有群居習性、對環境刺激保持警覺，利用地下洞穴獲得休息空間。",
+        "referenceUrl": "https://animaldiversity.org/accounts/Oryctolagus_cuniculus/"
+      },
+      "description": "你需要在安心相處中慢慢建立信任。或許不會一開始就展露心意，卻會將對方不經意說過的小事放在心上。",
+      "relationshipBehavior": {
+        "meeting": "保持適當距離，觀察對方。",
+        "ambiguity": "被真誠細微的舉動打動。",
+        "dating": "喜歡溫柔陪伴和細膩浪漫。",
+        "conflict": "先整理情緒，再說出真心話。"
+      },
+      "needsAndTriggers": [
+        {
+          "need": "穩定安全感",
+          "trigger": "突然冷淡"
+        },
+        {
+          "need": "溫柔情緒回應",
+          "trigger": "感受被嘲笑"
+        },
+        {
+          "need": "耐心尊重",
+          "trigger": "被催促做決定"
+        }
+      ],
+      "blindSpot": "可能太在意對方的感受，反而不敢表達自己的不滿。",
+      "growth": "溫柔不代表必須委屈自己，真正的安全感也包含勇敢說出不舒服。",
+      "visual": {
+        "prop": "乾燥花束",
+        "palette": [
+          {
+            "name": "蜜桃粉",
+            "hex": "#E9B8BA"
+          },
+          {
+            "name": "奶油白",
+            "hex": "#FFF2DC"
+          },
+          {
+            "name": "薰衣草紫",
+            "hex": "#C6B6DC"
+          }
+        ],
+        "direction": "細膩、長耳、害羞、自然蹲坐",
+        "plannedSpritePath": "assets/animals/GTBR.png"
+      }
+    },
+    "GTBP": {
+      "code": "GTBP",
+      "name": "築夢河狸",
+      "animal": "北美河狸",
+      "animalEnglish": "North American Beaver",
+      "titleEnglish": "The Future Builder",
+      "quote": "比起承諾永遠，我更想和你一起把未來慢慢建起來。",
+      "animalInspiration": {
+        "description": "以家庭群體生活，共同建造水壩及巢穴，打造生活環境。",
+        "referenceUrl": "https://www.amnh.org/exhibitions/permanent/north-american-mammals/north-american-beaver"
+      },
+      "description": "你相信感情需要長時間累積，比起瞬間熱烈，更看重能否共同面對生活。未來的每一份規劃裡都有對方。",
+      "relationshipBehavior": {
+        "meeting": "觀察對方生活態度。",
+        "ambiguity": "逐步了解未來方向。",
+        "dating": "共同規劃生活及長期目標。",
+        "conflict": "先整理想法，再提出改善方式。"
+      },
+      "needsAndTriggers": [
+        {
+          "need": "安定可預期的關係",
+          "trigger": "反覆改變承諾"
+        },
+        {
+          "need": "共同努力",
+          "trigger": "永遠只有自己付出"
+        },
+        {
+          "need": "充足思考時間",
+          "trigger": "倉促重大決定"
+        }
+      ],
+      "blindSpot": "容易太專注未來，忘記享受當下的相處。",
+      "growth": "不需要等到一切準備完美，現在就值得擁有幸福。",
+      "visual": {
+        "prop": "房屋設計藍圖",
+        "palette": [
+          {
+            "name": "原木棕",
+            "hex": "#997356"
+          },
+          {
+            "name": "森林綠",
+            "hex": "#638367"
+          },
+          {
+            "name": "米黃色",
+            "hex": "#E8D9B5"
+          }
+        ],
+        "direction": "踏實、棕毛、扁平尾巴",
+        "plannedSpritePath": "assets/animals/GTBP.png"
+      }
+    },
+    "GICR": {
+      "code": "GICR",
+      "name": "敏銳赤狐",
+      "animal": "赤狐",
+      "animalEnglish": "Red Fox",
+      "titleEnglish": "The Perceptive Romantic",
+      "quote": "我注意到的那些小事，都是因為我在意你。",
+      "animalInspiration": {
+        "description": "感官敏銳，通常獨自覓食，擅長觀察並在適當時機採取行動。",
+        "referenceUrl": "https://home.nps.gov/articles/red-fox.htm"
+      },
+      "description": "你不容易敞開心房，先觀察言行是否一致。真正喜歡一個人時，會留意許多小細節，並用出乎意料的方式表達心意。",
+      "relationshipBehavior": {
+        "meeting": "不急著投入，先觀察。",
+        "ambiguity": "細微關心展現喜歡。",
+        "dating": "享受專屬情感默契。",
+        "conflict": "直接指出察覺的問題。"
+      },
+      "needsAndTriggers": [
+        {
+          "need": "真誠與信任",
+          "trigger": "言行不一致"
+        },
+        {
+          "need": "被理解的默契",
+          "trigger": "刻意隱瞞重要事情"
+        },
+        {
+          "need": "獨立空間",
+          "trigger": "過度干涉私人領域"
+        }
+      ],
+      "blindSpot": "敏銳的觀察力有時讓自己陷入過度解讀。",
+      "growth": "相信自己的觀察，也要記得向對方求證，而不是替對方決定答案。",
+      "visual": {
+        "prop": "收藏回憶的木盒",
+        "palette": [
+          {
+            "name": "赤狐橘",
+            "hex": "#C66B3E"
+          },
+          {
+            "name": "酒紅色",
+            "hex": "#884653"
+          },
+          {
+            "name": "象牙白",
+            "hex": "#F4E7D3"
+          }
+        ],
+        "direction": "若有所思、赤橘毛色、白胸與白尾尖",
+        "plannedSpritePath": "assets/animals/GICR.png"
+      }
+    },
+    "GICP": {
+      "code": "GICP",
+      "name": "清醒貓頭鷹",
+      "animal": "大角鴞",
+      "animalEnglish": "Great Horned Owl",
+      "titleEnglish": "The Rational Lover",
+      "quote": "心動很重要，但我也希望我們真的適合彼此。",
+      "animalInspiration": {
+        "description": "具有敏銳聽覺與夜間視力，常停在高處觀察環境，具有領域性。",
+        "referenceUrl": "https://www.allaboutbirds.org/guide/Great_Horned_Owl"
+      },
+      "description": "你不會只因一時心動便做決定，希望了解價值觀、生活習慣及長期目標，確認適合之後才投入。",
+      "relationshipBehavior": {
+        "meeting": "冷靜觀察，不輕易表態。",
+        "ambiguity": "重視深入對話及思想交流。",
+        "dating": "保有獨立生活，重視實際契合。",
+        "conflict": "分析原因並直接溝通。"
+      },
+      "needsAndTriggers": [
+        {
+          "need": "清楚界線",
+          "trigger": "過度控制"
+        },
+        {
+          "need": "有邏輯且尊重的溝通",
+          "trigger": "人身攻擊與情緒勒索"
+        },
+        {
+          "need": "價值觀契合",
+          "trigger": "重大決策缺乏共識"
+        }
+      ],
+      "blindSpot": "過度依賴理性分析，可能把伴侶情緒當成待解決的問題。",
+      "growth": "有些感受不需要被證明合理，只需要被聽見。",
+      "visual": {
+        "prop": "一本書",
+        "palette": [
+          {
+            "name": "午夜藍",
+            "hex": "#37465E"
+          },
+          {
+            "name": "煙灰棕",
+            "hex": "#84776E"
+          },
+          {
+            "name": "古銅金",
+            "hex": "#C7A66C"
+          }
+        ],
+        "direction": "沉著、專注、耳羽簇、金色眼睛",
+        "plannedSpritePath": "assets/animals/GICP.png"
+      }
+    },
+    "GIBR": {
+      "code": "GIBR",
+      "name": "秘密小熊貓",
+      "animal": "小熊貓",
+      "animalEnglish": "Red Panda",
+      "titleEnglish": "The Quiet Romantic",
+      "quote": "我沒有不想你，只是想你的時候不一定會告訴你。",
+      "animalInspiration": {
+        "description": "多數時間獨居，較安靜，擅長在樹上活動，以細微聲音溝通。",
+        "referenceUrl": "https://nationalzoo.si.edu/animals/red-panda"
+      },
+      "description": "你擁有豐富而柔軟的內心，不輕易讓別人看見。享受獨處，也珍惜相處的時刻，會偷偷記住對方喜歡的一切。",
+      "relationshipBehavior": {
+        "meeting": "安靜觀察，慢慢建立熟悉感。",
+        "ambiguity": "透過小細節偷偷表達心意。",
+        "dating": "保有私人空間，偶爾製造低調浪漫。",
+        "conflict": "獨自整理感受，準備好後再談。"
+      },
+      "needsAndTriggers": [
+        {
+          "need": "被耐心理解",
+          "trigger": "被催促敞開心房"
+        },
+        {
+          "need": "獨處自由",
+          "trigger": "被誤解為不在乎"
+        },
+        {
+          "need": "專屬默契",
+          "trigger": "隱私被侵犯"
+        }
+      ],
+      "blindSpot": "太習慣將感受藏在心裡，讓伴侶無法確認心意。",
+      "growth": "不必改變自己的安靜，但可以讓對方知道這份安靜裡也有愛。",
+      "visual": {
+        "prop": "秘密日記",
+        "palette": [
+          {
+            "name": "楓葉紅",
+            "hex": "#B65C48"
+          },
+          {
+            "name": "暖栗棕",
+            "hex": "#916758"
+          },
+          {
+            "name": "柔霧粉",
+            "hex": "#E6C4C3"
+          }
+        ],
+        "direction": "內斂、蓬鬆帶環尾巴、白色面部花紋",
+        "plannedSpritePath": "assets/animals/GIBR.png"
+      }
+    },
+    "GIBP": {
+      "code": "GIBP",
+      "name": "悠然無尾熊",
+      "animal": "無尾熊",
+      "animalEnglish": "Koala",
+      "titleEnglish": "The Peaceful Lover",
+      "quote": "最好的愛情，是我們都能安心地做自己。",
+      "animalInspiration": {
+        "description": "天性偏向獨居，大量時間休息進食，具有高度專門化的飲食與生活習性。",
+        "referenceUrl": "https://animals.sandiegozoo.org/animals/koala"
+      },
+      "description": "你喜歡按照自己的節奏生活，不願為追求愛情打亂生活平衡。期待彼此信任、尊重並舒服地長久相處。",
+      "relationshipBehavior": {
+        "meeting": "自然相處，不急著推進。",
+        "ambiguity": "透過時間確認生活節奏是否契合。",
+        "dating": "重視安定獨立、不過度消耗的陪伴。",
+        "conflict": "冷靜休息，再平和討論。"
+      },
+      "needsAndTriggers": [
+        {
+          "need": "平靜穩定生活",
+          "trigger": "頻繁情緒起伏"
+        },
+        {
+          "need": "個人空間",
+          "trigger": "被要求全天候陪伴"
+        },
+        {
+          "need": "生活節奏被尊重",
+          "trigger": "被迫改變習慣"
+        }
+      ],
+      "blindSpot": "習慣維持現狀，可能讓伴侶感覺關係缺乏主動經營。",
+      "growth": "穩定不代表停滯，偶爾主動為感情做出改變，也能讓幸福延續。",
+      "visual": {
+        "prop": "抱枕",
+        "palette": [
+          {
+            "name": "霧灰色",
+            "hex": "#A5A8AA"
+          },
+          {
+            "name": "尤加利綠",
+            "hex": "#91AA97"
+          },
+          {
+            "name": "柔米白",
+            "hex": "#EDE8DF"
+          }
+        ],
+        "direction": "沉穩、圓大毛耳、橢圓黑鼻",
+        "plannedSpritePath": "assets/animals/GIBP.png"
+      }
+    }
+  }
+}
