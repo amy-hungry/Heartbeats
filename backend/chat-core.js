@@ -1,4 +1,4 @@
-import personalities from '../data/personality-types.json' with {type:'json'};
+import personalities from '../data/personality-types.json';
 export const STAGES={first_meeting:'剛認識：從認識彼此、建立熟悉感開始。',ambiguous:'曖昧中：逐漸增加關心與默契。',dating:'交往中：以陪伴、溝通與尊重彼此空間為核心。'};
 export function chatMessages(body){
  if(!body||!Object.hasOwn(personalities.typeByCode,body.code)||!Object.hasOwn(STAGES,body.stage))throw Error('人格或階段不正確');
